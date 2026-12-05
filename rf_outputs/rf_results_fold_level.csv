@@ -1,0 +1,9 @@
+,mean (SD) over test folds
+ROC-AUC,0.597 (0.028)
+PR-AUC,0.048 (0.007)
+PR-AUC / prevalence,1.892 (0.273)
+Brier score,0.024 (0.001)
+Capture in top 10% risk,0.219 (0.034)
+Lift in top 10%,2.187 (0.342)
+Calibration intercept,0.157 (1.308)
+Calibration slope,1.046 (0.375)

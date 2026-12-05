@@ -1,0 +1,4 @@
+Group,ROC-AUC,PR-AUC
+All children,0.598 (0.566 to 0.630),0.043 (0.036 to 0.054)
+Under 2 years,0.620 (0.582 to 0.657),0.055 (0.045 to 0.070)
+Age 2 to 4 years,0.507 (0.462 to 0.556),0.026 (0.020 to 0.045)
