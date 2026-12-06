@@ -1,0 +1,1471 @@
+Model,repeat,fold,Feature,Importance
+Random Forest,1,1,age_m,0.13994834015187615
+Random Forest,1,1,female,0.022128660349079714
+Random Forest,1,1,birth_size,0.013955414664482356
+Random Forest,1,1,birth_wt,0.03996636652902751
+Random Forest,1,1,birth_order,0.010397738035132045
+Random Forest,1,1,birth_interval,0.02796048713393468
+Random Forest,1,1,anc_cat,0.011850139703631612
+Random Forest,1,1,facility_delivery,0.005704881393078888
+Random Forest,1,1,csection,0.007302179663833477
+Random Forest,1,1,early_bf,0.00844268220138599
+Random Forest,1,1,bf_status,0.00637706684841189
+Random Forest,1,1,bottle,0.006495408025221633
+Random Forest,1,1,fg_flesh,0.005197023864458012
+Random Forest,1,1,dds,0.023493587975535052
+Random Forest,1,1,bd9,0.023134968620706402
+Random Forest,1,1,suppl_yday,0.00507809968753525
+Random Forest,1,1,diarrhoea_2w,0.01112938454336704
+Random Forest,1,1,cough_2w,0.01816094276336071
+Random Forest,1,1,breathing_2w,0.010802002164620902
+Random Forest,1,1,wealth,0.03889569347802609
+Random Forest,1,1,urban,0.017165310556855398
+Random Forest,1,1,floor_quality,0.013773582206075328
+Random Forest,1,1,handwash_place,0.019650584501192128
+Random Forest,1,1,hh_size,0.07174601761401869
+Random Forest,1,1,n_under5,0.018331627933835085
+Random Forest,1,1,edu_level,0.057619592284854436
+Random Forest,1,1,wb4,0.12298600534879005
+Random Forest,1,1,cm11,0.03263253048034246
+Random Forest,1,1,division,0.0066263366180356826
+Random Forest,1,1,division,0.011507864837193639
+Random Forest,1,1,division,0.01383741360919714
+Random Forest,1,1,division,0.008813638569280607
+Random Forest,1,1,division,0.009555040207048218
+Random Forest,1,1,division,0.010360918786729515
+Random Forest,1,1,division,0.009599721449685041
+Random Forest,1,1,division,0.00773231052907906
+Random Forest,1,1,toilet_cat,0.01303259550279696
+Random Forest,1,1,toilet_cat,0.011078986146641111
+Random Forest,1,1,toilet_cat,0.010271779850402105
+Random Forest,1,1,toilet_cat,0.003081587275021513
+Random Forest,1,1,water_cat,0.012975253898037194
+Random Forest,1,1,water_cat,0.011914815316036916
+Random Forest,1,1,water_cat,0.012568607730300005
+Random Forest,1,1,water_cat,0.0054704213697463235
+Random Forest,1,1,fuel_cat,0.010444269996032932
+Random Forest,1,1,fuel_cat,0.014833464784062132
+Random Forest,1,1,fuel_cat,0.012686838958347121
+Random Forest,1,1,fuel_cat,0.00952635008911742
+Random Forest,1,1,fuel_cat,0.003755465754540484
+LightGBM,1,1,age_m,441.0
+LightGBM,1,1,female,77.0
+LightGBM,1,1,birth_size,51.0
+LightGBM,1,1,birth_wt,177.0
+LightGBM,1,1,birth_order,42.0
+LightGBM,1,1,birth_interval,71.0
+LightGBM,1,1,anc_cat,38.0
+LightGBM,1,1,facility_delivery,17.0
+LightGBM,1,1,csection,27.0
+LightGBM,1,1,early_bf,46.0
+LightGBM,1,1,bf_status,16.0
+LightGBM,1,1,bottle,25.0
+LightGBM,1,1,fg_flesh,15.0
+LightGBM,1,1,dds,103.0
+LightGBM,1,1,bd9,77.0
+LightGBM,1,1,suppl_yday,18.0
+LightGBM,1,1,diarrhoea_2w,31.0
+LightGBM,1,1,cough_2w,66.0
+LightGBM,1,1,breathing_2w,18.0
+LightGBM,1,1,wealth,140.0
+LightGBM,1,1,urban,50.0
+LightGBM,1,1,floor_quality,39.0
+LightGBM,1,1,handwash_place,41.0
+LightGBM,1,1,hh_size,198.0
+LightGBM,1,1,n_under5,21.0
+LightGBM,1,1,edu_level,166.0
+LightGBM,1,1,wb4,348.0
+LightGBM,1,1,cm11,108.0
+LightGBM,1,1,division,13.0
+LightGBM,1,1,division,43.0
+LightGBM,1,1,division,54.0
+LightGBM,1,1,division,6.0
+LightGBM,1,1,division,29.0
+LightGBM,1,1,division,30.0
+LightGBM,1,1,division,19.0
+LightGBM,1,1,division,4.0
+LightGBM,1,1,toilet_cat,42.0
+LightGBM,1,1,toilet_cat,36.0
+LightGBM,1,1,toilet_cat,35.0
+LightGBM,1,1,toilet_cat,4.0
+LightGBM,1,1,water_cat,38.0
+LightGBM,1,1,water_cat,20.0
+LightGBM,1,1,water_cat,47.0
+LightGBM,1,1,water_cat,11.0
+LightGBM,1,1,fuel_cat,29.0
+LightGBM,1,1,fuel_cat,30.0
+LightGBM,1,1,fuel_cat,25.0
+LightGBM,1,1,fuel_cat,15.0
+LightGBM,1,1,fuel_cat,3.0
+Random Forest,1,2,age_m,0.13805530163230223
+Random Forest,1,2,female,0.021469792432433053
+Random Forest,1,2,birth_size,0.013905114284112351
+Random Forest,1,2,birth_wt,0.04070953216687944
+Random Forest,1,2,birth_order,0.010452823471329845
+Random Forest,1,2,birth_interval,0.027962002974897728
+Random Forest,1,2,anc_cat,0.012172235874565167
+Random Forest,1,2,facility_delivery,0.005141600991358172
+Random Forest,1,2,csection,0.006708770456809389
+Random Forest,1,2,early_bf,0.00906308340209132
+Random Forest,1,2,bf_status,0.005306947971071384
+Random Forest,1,2,bottle,0.00745375852407741
+Random Forest,1,2,fg_flesh,0.005084062217389995
+Random Forest,1,2,dds,0.02407115093717275
+Random Forest,1,2,bd9,0.02472678258313811
+Random Forest,1,2,suppl_yday,0.0055904213729145264
+Random Forest,1,2,diarrhoea_2w,0.010882555104969351
+Random Forest,1,2,cough_2w,0.018266150034688195
+Random Forest,1,2,breathing_2w,0.011319971522467635
+Random Forest,1,2,wealth,0.040091012700391046
+Random Forest,1,2,urban,0.017131620690033347
+Random Forest,1,2,floor_quality,0.013447003163846926
+Random Forest,1,2,handwash_place,0.01999892383313568
+Random Forest,1,2,hh_size,0.07270065144947165
+Random Forest,1,2,n_under5,0.019836685493890466
+Random Forest,1,2,edu_level,0.06013921681679706
+Random Forest,1,2,wb4,0.12144483856049179
+Random Forest,1,2,cm11,0.030842569389870057
+Random Forest,1,2,division,0.006108785841122159
+Random Forest,1,2,division,0.011463328704164147
+Random Forest,1,2,division,0.012757558353847932
+Random Forest,1,2,division,0.008362483100764687
+Random Forest,1,2,division,0.009022990160531933
+Random Forest,1,2,division,0.010475890097283974
+Random Forest,1,2,division,0.008876600909793154
+Random Forest,1,2,division,0.007455738552061106
+Random Forest,1,2,toilet_cat,0.013298085480685016
+Random Forest,1,2,toilet_cat,0.011617890409870189
+Random Forest,1,2,toilet_cat,0.009744913210500031
+Random Forest,1,2,toilet_cat,0.003808510541124195
+Random Forest,1,2,water_cat,0.013372615525155451
+Random Forest,1,2,water_cat,0.01244800588120403
+Random Forest,1,2,water_cat,0.012106131294700423
+Random Forest,1,2,water_cat,0.004932358969487454
+Random Forest,1,2,fuel_cat,0.010959463173507943
+Random Forest,1,2,fuel_cat,0.014449547273009726
+Random Forest,1,2,fuel_cat,0.013081602740602011
+Random Forest,1,2,fuel_cat,0.008460749720653788
+Random Forest,1,2,fuel_cat,0.0032221700073347226
+LightGBM,1,2,age_m,429.0
+LightGBM,1,2,female,67.0
+LightGBM,1,2,birth_size,62.0
+LightGBM,1,2,birth_wt,197.0
+LightGBM,1,2,birth_order,39.0
+LightGBM,1,2,birth_interval,67.0
+LightGBM,1,2,anc_cat,44.0
+LightGBM,1,2,facility_delivery,17.0
+LightGBM,1,2,csection,34.0
+LightGBM,1,2,early_bf,49.0
+LightGBM,1,2,bf_status,16.0
+LightGBM,1,2,bottle,27.0
+LightGBM,1,2,fg_flesh,15.0
+LightGBM,1,2,dds,90.0
+LightGBM,1,2,bd9,110.0
+LightGBM,1,2,suppl_yday,16.0
+LightGBM,1,2,diarrhoea_2w,31.0
+LightGBM,1,2,cough_2w,43.0
+LightGBM,1,2,breathing_2w,24.0
+LightGBM,1,2,wealth,141.0
+LightGBM,1,2,urban,51.0
+LightGBM,1,2,floor_quality,30.0
+LightGBM,1,2,handwash_place,39.0
+LightGBM,1,2,hh_size,211.0
+LightGBM,1,2,n_under5,15.0
+LightGBM,1,2,edu_level,155.0
+LightGBM,1,2,wb4,358.0
+LightGBM,1,2,cm11,80.0
+LightGBM,1,2,division,19.0
+LightGBM,1,2,division,45.0
+LightGBM,1,2,division,51.0
+LightGBM,1,2,division,8.0
+LightGBM,1,2,division,21.0
+LightGBM,1,2,division,39.0
+LightGBM,1,2,division,21.0
+LightGBM,1,2,division,16.0
+LightGBM,1,2,toilet_cat,35.0
+LightGBM,1,2,toilet_cat,25.0
+LightGBM,1,2,toilet_cat,30.0
+LightGBM,1,2,toilet_cat,1.0
+LightGBM,1,2,water_cat,37.0
+LightGBM,1,2,water_cat,20.0
+LightGBM,1,2,water_cat,46.0
+LightGBM,1,2,water_cat,5.0
+LightGBM,1,2,fuel_cat,42.0
+LightGBM,1,2,fuel_cat,38.0
+LightGBM,1,2,fuel_cat,34.0
+LightGBM,1,2,fuel_cat,4.0
+LightGBM,1,2,fuel_cat,6.0
+Random Forest,1,3,age_m,0.1380943762730728
+Random Forest,1,3,female,0.021676413829145137
+Random Forest,1,3,birth_size,0.01406636854203906
+Random Forest,1,3,birth_wt,0.04055047385250419
+Random Forest,1,3,birth_order,0.010635406179869779
+Random Forest,1,3,birth_interval,0.028224287678310072
+Random Forest,1,3,anc_cat,0.012218887038066274
+Random Forest,1,3,facility_delivery,0.005561112800861935
+Random Forest,1,3,csection,0.006849980241055472
+Random Forest,1,3,early_bf,0.008902958203794767
+Random Forest,1,3,bf_status,0.005701834984399611
+Random Forest,1,3,bottle,0.006995206023703645
+Random Forest,1,3,fg_flesh,0.004582146008088641
+Random Forest,1,3,dds,0.02399650717029155
+Random Forest,1,3,bd9,0.024347530049846484
+Random Forest,1,3,suppl_yday,0.004669324904333684
+Random Forest,1,3,diarrhoea_2w,0.011652937956813068
+Random Forest,1,3,cough_2w,0.01818859641658988
+Random Forest,1,3,breathing_2w,0.011119926195044068
+Random Forest,1,3,wealth,0.04131114103482343
+Random Forest,1,3,urban,0.017055966660218996
+Random Forest,1,3,floor_quality,0.013018390949762024
+Random Forest,1,3,handwash_place,0.018905412334116765
+Random Forest,1,3,hh_size,0.07228481720480649
+Random Forest,1,3,n_under5,0.02044475976077336
+Random Forest,1,3,edu_level,0.057994648245220576
+Random Forest,1,3,wb4,0.12136177575746589
+Random Forest,1,3,cm11,0.032270222241498024
+Random Forest,1,3,division,0.0063253990609403385
+Random Forest,1,3,division,0.012594113302178038
+Random Forest,1,3,division,0.012915459221563392
+Random Forest,1,3,division,0.008460053956753593
+Random Forest,1,3,division,0.009650692829832174
+Random Forest,1,3,division,0.010276544616627388
+Random Forest,1,3,division,0.009716014996041375
+Random Forest,1,3,division,0.007472494594749077
+Random Forest,1,3,toilet_cat,0.012527259736619474
+Random Forest,1,3,toilet_cat,0.011180652326009595
+Random Forest,1,3,toilet_cat,0.009537483449342736
+Random Forest,1,3,toilet_cat,0.0038852787314513017
+Random Forest,1,3,water_cat,0.01324250138014743
+Random Forest,1,3,water_cat,0.012302055317462573
+Random Forest,1,3,water_cat,0.01204994270744451
+Random Forest,1,3,water_cat,0.005494768696202837
+Random Forest,1,3,fuel_cat,0.011359073822151762
+Random Forest,1,3,fuel_cat,0.014704025187531082
+Random Forest,1,3,fuel_cat,0.01339766677359127
+Random Forest,1,3,fuel_cat,0.00770817954395569
+Random Forest,1,3,fuel_cat,0.0025189312128887013
+LightGBM,1,3,age_m,412.0
+LightGBM,1,3,female,66.0
+LightGBM,1,3,birth_size,65.0
+LightGBM,1,3,birth_wt,197.0
+LightGBM,1,3,birth_order,36.0
+LightGBM,1,3,birth_interval,81.0
+LightGBM,1,3,anc_cat,44.0
+LightGBM,1,3,facility_delivery,11.0
+LightGBM,1,3,csection,39.0
+LightGBM,1,3,early_bf,44.0
+LightGBM,1,3,bf_status,9.0
+LightGBM,1,3,bottle,27.0
+LightGBM,1,3,fg_flesh,9.0
+LightGBM,1,3,dds,90.0
+LightGBM,1,3,bd9,102.0
+LightGBM,1,3,suppl_yday,12.0
+LightGBM,1,3,diarrhoea_2w,38.0
+LightGBM,1,3,cough_2w,62.0
+LightGBM,1,3,breathing_2w,28.0
+LightGBM,1,3,wealth,150.0
+LightGBM,1,3,urban,52.0
+LightGBM,1,3,floor_quality,33.0
+LightGBM,1,3,handwash_place,41.0
+LightGBM,1,3,hh_size,174.0
+LightGBM,1,3,n_under5,26.0
+LightGBM,1,3,edu_level,164.0
+LightGBM,1,3,wb4,380.0
+LightGBM,1,3,cm11,78.0
+LightGBM,1,3,division,11.0
+LightGBM,1,3,division,40.0
+LightGBM,1,3,division,60.0
+LightGBM,1,3,division,11.0
+LightGBM,1,3,division,19.0
+LightGBM,1,3,division,25.0
+LightGBM,1,3,division,28.0
+LightGBM,1,3,division,16.0
+LightGBM,1,3,toilet_cat,37.0
+LightGBM,1,3,toilet_cat,31.0
+LightGBM,1,3,toilet_cat,18.0
+LightGBM,1,3,toilet_cat,10.0
+LightGBM,1,3,water_cat,34.0
+LightGBM,1,3,water_cat,30.0
+LightGBM,1,3,water_cat,33.0
+LightGBM,1,3,water_cat,8.0
+LightGBM,1,3,fuel_cat,29.0
+LightGBM,1,3,fuel_cat,49.0
+LightGBM,1,3,fuel_cat,33.0
+LightGBM,1,3,fuel_cat,6.0
+LightGBM,1,3,fuel_cat,2.0
+Random Forest,1,4,age_m,0.13563725879846703
+Random Forest,1,4,female,0.02248256431850561
+Random Forest,1,4,birth_size,0.01389063378691031
+Random Forest,1,4,birth_wt,0.04115349811652795
+Random Forest,1,4,birth_order,0.010541668237678568
+Random Forest,1,4,birth_interval,0.028758482579208097
+Random Forest,1,4,anc_cat,0.011998279427829803
+Random Forest,1,4,facility_delivery,0.005749300262261387
+Random Forest,1,4,csection,0.006576593943308172
+Random Forest,1,4,early_bf,0.008775325598238347
+Random Forest,1,4,bf_status,0.006879086297310067
+Random Forest,1,4,bottle,0.006545343899902948
+Random Forest,1,4,fg_flesh,0.005162702856291679
+Random Forest,1,4,dds,0.0256978445819669
+Random Forest,1,4,bd9,0.0239213526704898
+Random Forest,1,4,suppl_yday,0.005325187804124276
+Random Forest,1,4,diarrhoea_2w,0.01136393253141982
+Random Forest,1,4,cough_2w,0.017823950025248045
+Random Forest,1,4,breathing_2w,0.011328987588269468
+Random Forest,1,4,wealth,0.041316282120153494
+Random Forest,1,4,urban,0.01614227890477594
+Random Forest,1,4,floor_quality,0.01378277627383816
+Random Forest,1,4,handwash_place,0.020522649788918504
+Random Forest,1,4,hh_size,0.07163753936410067
+Random Forest,1,4,n_under5,0.019706058092675838
+Random Forest,1,4,edu_level,0.05636162430173299
+Random Forest,1,4,wb4,0.11769544141949112
+Random Forest,1,4,cm11,0.031182631538537495
+Random Forest,1,4,division,0.006269508849874298
+Random Forest,1,4,division,0.012791230441573362
+Random Forest,1,4,division,0.013400621172778817
+Random Forest,1,4,division,0.009102591643357335
+Random Forest,1,4,division,0.009513054431892239
+Random Forest,1,4,division,0.010716850932018997
+Random Forest,1,4,division,0.010146755015213376
+Random Forest,1,4,division,0.008171348041390194
+Random Forest,1,4,toilet_cat,0.012817675622760656
+Random Forest,1,4,toilet_cat,0.011752526903005614
+Random Forest,1,4,toilet_cat,0.010646410374204496
+Random Forest,1,4,toilet_cat,0.004345803323711363
+Random Forest,1,4,water_cat,0.013050769878624914
+Random Forest,1,4,water_cat,0.01247407960498623
+Random Forest,1,4,water_cat,0.012076837083568518
+Random Forest,1,4,water_cat,0.005593370437004947
+Random Forest,1,4,fuel_cat,0.009872321611202
+Random Forest,1,4,fuel_cat,0.01462310481840819
+Random Forest,1,4,fuel_cat,0.013374369457291377
+Random Forest,1,4,fuel_cat,0.008058904658811667
+Random Forest,1,4,fuel_cat,0.003242590570138973
+LightGBM,1,4,age_m,413.0
+LightGBM,1,4,female,64.0
+LightGBM,1,4,birth_size,68.0
+LightGBM,1,4,birth_wt,190.0
+LightGBM,1,4,birth_order,36.0
+LightGBM,1,4,birth_interval,74.0
+LightGBM,1,4,anc_cat,56.0
+LightGBM,1,4,facility_delivery,23.0
+LightGBM,1,4,csection,41.0
+LightGBM,1,4,early_bf,44.0
+LightGBM,1,4,bf_status,22.0
+LightGBM,1,4,bottle,27.0
+LightGBM,1,4,fg_flesh,14.0
+LightGBM,1,4,dds,90.0
+LightGBM,1,4,bd9,89.0
+LightGBM,1,4,suppl_yday,23.0
+LightGBM,1,4,diarrhoea_2w,32.0
+LightGBM,1,4,cough_2w,46.0
+LightGBM,1,4,breathing_2w,28.0
+LightGBM,1,4,wealth,129.0
+LightGBM,1,4,urban,39.0
+LightGBM,1,4,floor_quality,36.0
+LightGBM,1,4,handwash_place,39.0
+LightGBM,1,4,hh_size,207.0
+LightGBM,1,4,n_under5,28.0
+LightGBM,1,4,edu_level,177.0
+LightGBM,1,4,wb4,334.0
+LightGBM,1,4,cm11,81.0
+LightGBM,1,4,division,10.0
+LightGBM,1,4,division,53.0
+LightGBM,1,4,division,62.0
+LightGBM,1,4,division,5.0
+LightGBM,1,4,division,25.0
+LightGBM,1,4,division,23.0
+LightGBM,1,4,division,30.0
+LightGBM,1,4,division,17.0
+LightGBM,1,4,toilet_cat,38.0
+LightGBM,1,4,toilet_cat,41.0
+LightGBM,1,4,toilet_cat,18.0
+LightGBM,1,4,toilet_cat,11.0
+LightGBM,1,4,water_cat,39.0
+LightGBM,1,4,water_cat,15.0
+LightGBM,1,4,water_cat,39.0
+LightGBM,1,4,water_cat,2.0
+LightGBM,1,4,fuel_cat,31.0
+LightGBM,1,4,fuel_cat,45.0
+LightGBM,1,4,fuel_cat,37.0
+LightGBM,1,4,fuel_cat,8.0
+LightGBM,1,4,fuel_cat,1.0
+Random Forest,1,5,age_m,0.14015342275431486
+Random Forest,1,5,female,0.021642217796174062
+Random Forest,1,5,birth_size,0.015088322170043012
+Random Forest,1,5,birth_wt,0.04231056735896528
+Random Forest,1,5,birth_order,0.010270004615848509
+Random Forest,1,5,birth_interval,0.02880090089024406
+Random Forest,1,5,anc_cat,0.012514884081479724
+Random Forest,1,5,facility_delivery,0.005637333200240003
+Random Forest,1,5,csection,0.007418302569547737
+Random Forest,1,5,early_bf,0.00893711897501082
+Random Forest,1,5,bf_status,0.005883980538139019
+Random Forest,1,5,bottle,0.00682128622616826
+Random Forest,1,5,fg_flesh,0.005100322756716048
+Random Forest,1,5,dds,0.02479471056984217
+Random Forest,1,5,bd9,0.02380266767161643
+Random Forest,1,5,suppl_yday,0.005747991432674059
+Random Forest,1,5,diarrhoea_2w,0.010228290680831578
+Random Forest,1,5,cough_2w,0.01835952941633715
+Random Forest,1,5,breathing_2w,0.01075324974540893
+Random Forest,1,5,wealth,0.039401088991076666
+Random Forest,1,5,urban,0.01722122592475084
+Random Forest,1,5,floor_quality,0.0128324176954252
+Random Forest,1,5,handwash_place,0.019389685933789112
+Random Forest,1,5,hh_size,0.07319310161229248
+Random Forest,1,5,n_under5,0.019185100539490192
+Random Forest,1,5,edu_level,0.05782407601003042
+Random Forest,1,5,wb4,0.11848809156577651
+Random Forest,1,5,cm11,0.03050580119969242
+Random Forest,1,5,division,0.0067653792371879075
+Random Forest,1,5,division,0.012772401096250519
+Random Forest,1,5,division,0.012978320309492948
+Random Forest,1,5,division,0.008840075368746815
+Random Forest,1,5,division,0.008348389374811624
+Random Forest,1,5,division,0.009989356701985804
+Random Forest,1,5,division,0.009451432235700302
+Random Forest,1,5,division,0.006932988141885663
+Random Forest,1,5,toilet_cat,0.012618026553100287
+Random Forest,1,5,toilet_cat,0.011170369204276663
+Random Forest,1,5,toilet_cat,0.010096832653287929
+Random Forest,1,5,toilet_cat,0.004281884466357463
+Random Forest,1,5,water_cat,0.013454191626456773
+Random Forest,1,5,water_cat,0.012433270131140968
+Random Forest,1,5,water_cat,0.012026990519872969
+Random Forest,1,5,water_cat,0.005757334003151326
+Random Forest,1,5,fuel_cat,0.010987510063764382
+Random Forest,1,5,fuel_cat,0.014061953401942957
+Random Forest,1,5,fuel_cat,0.013020235024424683
+Random Forest,1,5,fuel_cat,0.008369657308477378
+Random Forest,1,5,fuel_cat,0.0033377096557591296
+LightGBM,1,5,age_m,427.0
+LightGBM,1,5,female,65.0
+LightGBM,1,5,birth_size,72.0
+LightGBM,1,5,birth_wt,213.0
+LightGBM,1,5,birth_order,30.0
+LightGBM,1,5,birth_interval,81.0
+LightGBM,1,5,anc_cat,55.0
+LightGBM,1,5,facility_delivery,18.0
+LightGBM,1,5,csection,43.0
+LightGBM,1,5,early_bf,45.0
+LightGBM,1,5,bf_status,15.0
+LightGBM,1,5,bottle,35.0
+LightGBM,1,5,fg_flesh,14.0
+LightGBM,1,5,dds,89.0
+LightGBM,1,5,bd9,84.0
+LightGBM,1,5,suppl_yday,26.0
+LightGBM,1,5,diarrhoea_2w,47.0
+LightGBM,1,5,cough_2w,62.0
+LightGBM,1,5,breathing_2w,28.0
+LightGBM,1,5,wealth,127.0
+LightGBM,1,5,urban,33.0
+LightGBM,1,5,floor_quality,59.0
+LightGBM,1,5,handwash_place,31.0
+LightGBM,1,5,hh_size,189.0
+LightGBM,1,5,n_under5,14.0
+LightGBM,1,5,edu_level,145.0
+LightGBM,1,5,wb4,347.0
+LightGBM,1,5,cm11,68.0
+LightGBM,1,5,division,13.0
+LightGBM,1,5,division,45.0
+LightGBM,1,5,division,59.0
+LightGBM,1,5,division,8.0
+LightGBM,1,5,division,15.0
+LightGBM,1,5,division,33.0
+LightGBM,1,5,division,24.0
+LightGBM,1,5,division,7.0
+LightGBM,1,5,toilet_cat,35.0
+LightGBM,1,5,toilet_cat,30.0
+LightGBM,1,5,toilet_cat,28.0
+LightGBM,1,5,toilet_cat,6.0
+LightGBM,1,5,water_cat,35.0
+LightGBM,1,5,water_cat,25.0
+LightGBM,1,5,water_cat,32.0
+LightGBM,1,5,water_cat,10.0
+LightGBM,1,5,fuel_cat,35.0
+LightGBM,1,5,fuel_cat,49.0
+LightGBM,1,5,fuel_cat,39.0
+LightGBM,1,5,fuel_cat,5.0
+LightGBM,1,5,fuel_cat,5.0
+Random Forest,2,1,age_m,0.1367151466123059
+Random Forest,2,1,female,0.021515793550097875
+Random Forest,2,1,birth_size,0.013934019938134569
+Random Forest,2,1,birth_wt,0.04212335483434094
+Random Forest,2,1,birth_order,0.010936529026786745
+Random Forest,2,1,birth_interval,0.0280921522391309
+Random Forest,2,1,anc_cat,0.011684615189656501
+Random Forest,2,1,facility_delivery,0.005544208411566067
+Random Forest,2,1,csection,0.007164299279130115
+Random Forest,2,1,early_bf,0.008936130604241822
+Random Forest,2,1,bf_status,0.006126906066961571
+Random Forest,2,1,bottle,0.006657597984579302
+Random Forest,2,1,fg_flesh,0.005017699232087528
+Random Forest,2,1,dds,0.023670885330520582
+Random Forest,2,1,bd9,0.023867401413748515
+Random Forest,2,1,suppl_yday,0.005423204398751328
+Random Forest,2,1,diarrhoea_2w,0.011367744003296433
+Random Forest,2,1,cough_2w,0.0179720604264403
+Random Forest,2,1,breathing_2w,0.0121075109489714
+Random Forest,2,1,wealth,0.040206683837749946
+Random Forest,2,1,urban,0.017066965813055335
+Random Forest,2,1,floor_quality,0.012939762121389857
+Random Forest,2,1,handwash_place,0.019992600638169426
+Random Forest,2,1,hh_size,0.07161170559617368
+Random Forest,2,1,n_under5,0.020274635058705904
+Random Forest,2,1,edu_level,0.05598544627464428
+Random Forest,2,1,wb4,0.11887810949215616
+Random Forest,2,1,cm11,0.03130414818688767
+Random Forest,2,1,division,0.006806678414919693
+Random Forest,2,1,division,0.01235955944399617
+Random Forest,2,1,division,0.013729677216829446
+Random Forest,2,1,division,0.00863805443162628
+Random Forest,2,1,division,0.009629479697725077
+Random Forest,2,1,division,0.011345088471648798
+Random Forest,2,1,division,0.008969805142523716
+Random Forest,2,1,division,0.007690817490765195
+Random Forest,2,1,toilet_cat,0.01295616638942339
+Random Forest,2,1,toilet_cat,0.011444140229622488
+Random Forest,2,1,toilet_cat,0.010470324811232902
+Random Forest,2,1,toilet_cat,0.003384781366412697
+Random Forest,2,1,water_cat,0.013861184085334197
+Random Forest,2,1,water_cat,0.012187439467847276
+Random Forest,2,1,water_cat,0.012136460563445918
+Random Forest,2,1,water_cat,0.00565348320739407
+Random Forest,2,1,fuel_cat,0.010666199439853048
+Random Forest,2,1,fuel_cat,0.014649049690020855
+Random Forest,2,1,fuel_cat,0.013846120986975054
+Random Forest,2,1,fuel_cat,0.008860588962540418
+Random Forest,2,1,fuel_cat,0.003597583980182796
+LightGBM,2,1,age_m,458.0
+LightGBM,2,1,female,59.0
+LightGBM,2,1,birth_size,51.0
+LightGBM,2,1,birth_wt,204.0
+LightGBM,2,1,birth_order,35.0
+LightGBM,2,1,birth_interval,71.0
+LightGBM,2,1,anc_cat,45.0
+LightGBM,2,1,facility_delivery,29.0
+LightGBM,2,1,csection,40.0
+LightGBM,2,1,early_bf,43.0
+LightGBM,2,1,bf_status,11.0
+LightGBM,2,1,bottle,20.0
+LightGBM,2,1,fg_flesh,19.0
+LightGBM,2,1,dds,87.0
+LightGBM,2,1,bd9,74.0
+LightGBM,2,1,suppl_yday,26.0
+LightGBM,2,1,diarrhoea_2w,38.0
+LightGBM,2,1,cough_2w,47.0
+LightGBM,2,1,breathing_2w,26.0
+LightGBM,2,1,wealth,142.0
+LightGBM,2,1,urban,52.0
+LightGBM,2,1,floor_quality,29.0
+LightGBM,2,1,handwash_place,43.0
+LightGBM,2,1,hh_size,191.0
+LightGBM,2,1,n_under5,15.0
+LightGBM,2,1,edu_level,134.0
+LightGBM,2,1,wb4,380.0
+LightGBM,2,1,cm11,83.0
+LightGBM,2,1,division,10.0
+LightGBM,2,1,division,42.0
+LightGBM,2,1,division,61.0
+LightGBM,2,1,division,2.0
+LightGBM,2,1,division,19.0
+LightGBM,2,1,division,36.0
+LightGBM,2,1,division,28.0
+LightGBM,2,1,division,9.0
+LightGBM,2,1,toilet_cat,43.0
+LightGBM,2,1,toilet_cat,35.0
+LightGBM,2,1,toilet_cat,27.0
+LightGBM,2,1,toilet_cat,2.0
+LightGBM,2,1,water_cat,33.0
+LightGBM,2,1,water_cat,31.0
+LightGBM,2,1,water_cat,44.0
+LightGBM,2,1,water_cat,5.0
+LightGBM,2,1,fuel_cat,21.0
+LightGBM,2,1,fuel_cat,55.0
+LightGBM,2,1,fuel_cat,38.0
+LightGBM,2,1,fuel_cat,7.0
+LightGBM,2,1,fuel_cat,0.0
+Random Forest,2,2,age_m,0.13930958017954215
+Random Forest,2,2,female,0.021800700654640674
+Random Forest,2,2,birth_size,0.0148238953301709
+Random Forest,2,2,birth_wt,0.0425136328414883
+Random Forest,2,2,birth_order,0.010663604215378021
+Random Forest,2,2,birth_interval,0.028364124667914787
+Random Forest,2,2,anc_cat,0.012061537258110674
+Random Forest,2,2,facility_delivery,0.005605809419745734
+Random Forest,2,2,csection,0.006826691764898069
+Random Forest,2,2,early_bf,0.0093155144849107
+Random Forest,2,2,bf_status,0.006099037306522428
+Random Forest,2,2,bottle,0.007112963058304691
+Random Forest,2,2,fg_flesh,0.004801027478386877
+Random Forest,2,2,dds,0.024240389705897245
+Random Forest,2,2,bd9,0.024137216766018054
+Random Forest,2,2,suppl_yday,0.005508422723049988
+Random Forest,2,2,diarrhoea_2w,0.010584244811718395
+Random Forest,2,2,cough_2w,0.01740815257359224
+Random Forest,2,2,breathing_2w,0.011237910071163443
+Random Forest,2,2,wealth,0.04036647390389299
+Random Forest,2,2,urban,0.01624513456927872
+Random Forest,2,2,floor_quality,0.013422719189792062
+Random Forest,2,2,handwash_place,0.019664501606793797
+Random Forest,2,2,hh_size,0.07391517831708933
+Random Forest,2,2,n_under5,0.020117015261863398
+Random Forest,2,2,edu_level,0.05546426515866192
+Random Forest,2,2,wb4,0.1191918750059215
+Random Forest,2,2,cm11,0.03228952953613138
+Random Forest,2,2,division,0.00611483302689915
+Random Forest,2,2,division,0.011884466242877234
+Random Forest,2,2,division,0.013747923443267663
+Random Forest,2,2,division,0.008608262905910213
+Random Forest,2,2,division,0.009043540755372446
+Random Forest,2,2,division,0.010160680590709245
+Random Forest,2,2,division,0.009052566509700799
+Random Forest,2,2,division,0.007487188563021797
+Random Forest,2,2,toilet_cat,0.013041880940195262
+Random Forest,2,2,toilet_cat,0.011271050040900905
+Random Forest,2,2,toilet_cat,0.009692174708820472
+Random Forest,2,2,toilet_cat,0.0031713187879012943
+Random Forest,2,2,water_cat,0.013023612495472982
+Random Forest,2,2,water_cat,0.012272527676600852
+Random Forest,2,2,water_cat,0.011741843958091976
+Random Forest,2,2,water_cat,0.00505662440628669
+Random Forest,2,2,fuel_cat,0.01102129146359965
+Random Forest,2,2,fuel_cat,0.014354696139396118
+Random Forest,2,2,fuel_cat,0.013316161900994522
+Random Forest,2,2,fuel_cat,0.009006441023544125
+Random Forest,2,2,fuel_cat,0.003839766559558283
+LightGBM,2,2,age_m,438.0
+LightGBM,2,2,female,81.0
+LightGBM,2,2,birth_size,63.0
+LightGBM,2,2,birth_wt,225.0
+LightGBM,2,2,birth_order,33.0
+LightGBM,2,2,birth_interval,62.0
+LightGBM,2,2,anc_cat,51.0
+LightGBM,2,2,facility_delivery,19.0
+LightGBM,2,2,csection,33.0
+LightGBM,2,2,early_bf,46.0
+LightGBM,2,2,bf_status,16.0
+LightGBM,2,2,bottle,25.0
+LightGBM,2,2,fg_flesh,16.0
+LightGBM,2,2,dds,87.0
+LightGBM,2,2,bd9,81.0
+LightGBM,2,2,suppl_yday,19.0
+LightGBM,2,2,diarrhoea_2w,38.0
+LightGBM,2,2,cough_2w,63.0
+LightGBM,2,2,breathing_2w,27.0
+LightGBM,2,2,wealth,122.0
+LightGBM,2,2,urban,44.0
+LightGBM,2,2,floor_quality,27.0
+LightGBM,2,2,handwash_place,36.0
+LightGBM,2,2,hh_size,216.0
+LightGBM,2,2,n_under5,25.0
+LightGBM,2,2,edu_level,141.0
+LightGBM,2,2,wb4,360.0
+LightGBM,2,2,cm11,99.0
+LightGBM,2,2,division,8.0
+LightGBM,2,2,division,51.0
+LightGBM,2,2,division,51.0
+LightGBM,2,2,division,5.0
+LightGBM,2,2,division,30.0
+LightGBM,2,2,division,26.0
+LightGBM,2,2,division,29.0
+LightGBM,2,2,division,18.0
+LightGBM,2,2,toilet_cat,27.0
+LightGBM,2,2,toilet_cat,36.0
+LightGBM,2,2,toilet_cat,21.0
+LightGBM,2,2,toilet_cat,4.0
+LightGBM,2,2,water_cat,32.0
+LightGBM,2,2,water_cat,23.0
+LightGBM,2,2,water_cat,39.0
+LightGBM,2,2,water_cat,1.0
+LightGBM,2,2,fuel_cat,27.0
+LightGBM,2,2,fuel_cat,46.0
+LightGBM,2,2,fuel_cat,23.0
+LightGBM,2,2,fuel_cat,6.0
+LightGBM,2,2,fuel_cat,4.0
+Random Forest,2,3,age_m,0.13755801093556302
+Random Forest,2,3,female,0.02239768271171619
+Random Forest,2,3,birth_size,0.013671318936117014
+Random Forest,2,3,birth_wt,0.041311172343740626
+Random Forest,2,3,birth_order,0.010282738252178555
+Random Forest,2,3,birth_interval,0.02937643829158858
+Random Forest,2,3,anc_cat,0.01267420002972558
+Random Forest,2,3,facility_delivery,0.005544265502265734
+Random Forest,2,3,csection,0.006990122649108733
+Random Forest,2,3,early_bf,0.009086499505934638
+Random Forest,2,3,bf_status,0.005449235032729962
+Random Forest,2,3,bottle,0.006744124539234429
+Random Forest,2,3,fg_flesh,0.005117443441047265
+Random Forest,2,3,dds,0.024266310558526502
+Random Forest,2,3,bd9,0.023185516628733617
+Random Forest,2,3,suppl_yday,0.004398779179863483
+Random Forest,2,3,diarrhoea_2w,0.010623457200607487
+Random Forest,2,3,cough_2w,0.017669761083665678
+Random Forest,2,3,breathing_2w,0.011447053413497776
+Random Forest,2,3,wealth,0.04044263744705768
+Random Forest,2,3,urban,0.017264913304950943
+Random Forest,2,3,floor_quality,0.013740235245130475
+Random Forest,2,3,handwash_place,0.019495469748437983
+Random Forest,2,3,hh_size,0.07179279283101762
+Random Forest,2,3,n_under5,0.018661057905740283
+Random Forest,2,3,edu_level,0.05712903289195917
+Random Forest,2,3,wb4,0.12130390782834252
+Random Forest,2,3,cm11,0.032240403129596286
+Random Forest,2,3,division,0.006491099321864167
+Random Forest,2,3,division,0.012607645656869546
+Random Forest,2,3,division,0.013754999328073926
+Random Forest,2,3,division,0.00855775164984724
+Random Forest,2,3,division,0.009289892888924582
+Random Forest,2,3,division,0.00969837939560235
+Random Forest,2,3,division,0.009152999990309746
+Random Forest,2,3,division,0.007788820986423064
+Random Forest,2,3,toilet_cat,0.013460628090635333
+Random Forest,2,3,toilet_cat,0.01127762322931566
+Random Forest,2,3,toilet_cat,0.010219458407652626
+Random Forest,2,3,toilet_cat,0.004113476120417811
+Random Forest,2,3,water_cat,0.013777612333962823
+Random Forest,2,3,water_cat,0.013050367908896805
+Random Forest,2,3,water_cat,0.012079537827504842
+Random Forest,2,3,water_cat,0.004536117061677507
+Random Forest,2,3,fuel_cat,0.010899110300749883
+Random Forest,2,3,fuel_cat,0.01469272427356138
+Random Forest,2,3,fuel_cat,0.01346022764203771
+Random Forest,2,3,fuel_cat,0.00831550235101735
+Random Forest,2,3,fuel_cat,0.0029114446665778693
+LightGBM,2,3,age_m,447.0
+LightGBM,2,3,female,72.0
+LightGBM,2,3,birth_size,65.0
+LightGBM,2,3,birth_wt,209.0
+LightGBM,2,3,birth_order,28.0
+LightGBM,2,3,birth_interval,63.0
+LightGBM,2,3,anc_cat,39.0
+LightGBM,2,3,facility_delivery,19.0
+LightGBM,2,3,csection,48.0
+LightGBM,2,3,early_bf,48.0
+LightGBM,2,3,bf_status,2.0
+LightGBM,2,3,bottle,30.0
+LightGBM,2,3,fg_flesh,15.0
+LightGBM,2,3,dds,99.0
+LightGBM,2,3,bd9,104.0
+LightGBM,2,3,suppl_yday,14.0
+LightGBM,2,3,diarrhoea_2w,25.0
+LightGBM,2,3,cough_2w,57.0
+LightGBM,2,3,breathing_2w,34.0
+LightGBM,2,3,wealth,126.0
+LightGBM,2,3,urban,44.0
+LightGBM,2,3,floor_quality,34.0
+LightGBM,2,3,handwash_place,35.0
+LightGBM,2,3,hh_size,201.0
+LightGBM,2,3,n_under5,22.0
+LightGBM,2,3,edu_level,161.0
+LightGBM,2,3,wb4,361.0
+LightGBM,2,3,cm11,76.0
+LightGBM,2,3,division,11.0
+LightGBM,2,3,division,47.0
+LightGBM,2,3,division,50.0
+LightGBM,2,3,division,18.0
+LightGBM,2,3,division,18.0
+LightGBM,2,3,division,13.0
+LightGBM,2,3,division,20.0
+LightGBM,2,3,division,10.0
+LightGBM,2,3,toilet_cat,44.0
+LightGBM,2,3,toilet_cat,25.0
+LightGBM,2,3,toilet_cat,26.0
+LightGBM,2,3,toilet_cat,3.0
+LightGBM,2,3,water_cat,41.0
+LightGBM,2,3,water_cat,24.0
+LightGBM,2,3,water_cat,35.0
+LightGBM,2,3,water_cat,14.0
+LightGBM,2,3,fuel_cat,27.0
+LightGBM,2,3,fuel_cat,46.0
+LightGBM,2,3,fuel_cat,36.0
+LightGBM,2,3,fuel_cat,7.0
+LightGBM,2,3,fuel_cat,7.0
+Random Forest,2,4,age_m,0.13839642111588424
+Random Forest,2,4,female,0.022124062608896274
+Random Forest,2,4,birth_size,0.014255946230067755
+Random Forest,2,4,birth_wt,0.040868817895535106
+Random Forest,2,4,birth_order,0.010577380861911035
+Random Forest,2,4,birth_interval,0.028520692978708084
+Random Forest,2,4,anc_cat,0.01208555728816968
+Random Forest,2,4,facility_delivery,0.005648033598475818
+Random Forest,2,4,csection,0.00683439364883894
+Random Forest,2,4,early_bf,0.009284773784577949
+Random Forest,2,4,bf_status,0.006623009164095594
+Random Forest,2,4,bottle,0.00709402301157419
+Random Forest,2,4,fg_flesh,0.004839685025175502
+Random Forest,2,4,dds,0.024184207076815244
+Random Forest,2,4,bd9,0.02359490197161396
+Random Forest,2,4,suppl_yday,0.005280749254118378
+Random Forest,2,4,diarrhoea_2w,0.011126131099472882
+Random Forest,2,4,cough_2w,0.01822579793229847
+Random Forest,2,4,breathing_2w,0.011024534634645856
+Random Forest,2,4,wealth,0.039675864467879796
+Random Forest,2,4,urban,0.016910232057467833
+Random Forest,2,4,floor_quality,0.012790954650257981
+Random Forest,2,4,handwash_place,0.019761052923865773
+Random Forest,2,4,hh_size,0.0723525933835986
+Random Forest,2,4,n_under5,0.019864994510806287
+Random Forest,2,4,edu_level,0.05748573431899542
+Random Forest,2,4,wb4,0.11985199422182424
+Random Forest,2,4,cm11,0.03220098492204855
+Random Forest,2,4,division,0.006681784931116687
+Random Forest,2,4,division,0.012734085815683995
+Random Forest,2,4,division,0.013931917365639021
+Random Forest,2,4,division,0.008723084832635303
+Random Forest,2,4,division,0.008967704540599137
+Random Forest,2,4,division,0.010357709798793482
+Random Forest,2,4,division,0.010098625115879311
+Random Forest,2,4,division,0.007041866633708483
+Random Forest,2,4,toilet_cat,0.0128192459118135
+Random Forest,2,4,toilet_cat,0.011678114750377517
+Random Forest,2,4,toilet_cat,0.00961373460196715
+Random Forest,2,4,toilet_cat,0.004244348556217062
+Random Forest,2,4,water_cat,0.012790580500714797
+Random Forest,2,4,water_cat,0.012369939546308557
+Random Forest,2,4,water_cat,0.012121122634668701
+Random Forest,2,4,water_cat,0.005938994918847019
+Random Forest,2,4,fuel_cat,0.010821974009155806
+Random Forest,2,4,fuel_cat,0.014612491173862579
+Random Forest,2,4,fuel_cat,0.012374114660229878
+Random Forest,2,4,fuel_cat,0.007688573492377155
+Random Forest,2,4,fuel_cat,0.0029064615717853703
+LightGBM,2,4,age_m,433.0
+LightGBM,2,4,female,59.0
+LightGBM,2,4,birth_size,69.0
+LightGBM,2,4,birth_wt,171.0
+LightGBM,2,4,birth_order,32.0
+LightGBM,2,4,birth_interval,66.0
+LightGBM,2,4,anc_cat,48.0
+LightGBM,2,4,facility_delivery,22.0
+LightGBM,2,4,csection,34.0
+LightGBM,2,4,early_bf,44.0
+LightGBM,2,4,bf_status,11.0
+LightGBM,2,4,bottle,21.0
+LightGBM,2,4,fg_flesh,13.0
+LightGBM,2,4,dds,98.0
+LightGBM,2,4,bd9,92.0
+LightGBM,2,4,suppl_yday,18.0
+LightGBM,2,4,diarrhoea_2w,32.0
+LightGBM,2,4,cough_2w,63.0
+LightGBM,2,4,breathing_2w,22.0
+LightGBM,2,4,wealth,123.0
+LightGBM,2,4,urban,39.0
+LightGBM,2,4,floor_quality,42.0
+LightGBM,2,4,handwash_place,36.0
+LightGBM,2,4,hh_size,229.0
+LightGBM,2,4,n_under5,26.0
+LightGBM,2,4,edu_level,170.0
+LightGBM,2,4,wb4,371.0
+LightGBM,2,4,cm11,91.0
+LightGBM,2,4,division,17.0
+LightGBM,2,4,division,43.0
+LightGBM,2,4,division,51.0
+LightGBM,2,4,division,7.0
+LightGBM,2,4,division,13.0
+LightGBM,2,4,division,26.0
+LightGBM,2,4,division,24.0
+LightGBM,2,4,division,7.0
+LightGBM,2,4,toilet_cat,26.0
+LightGBM,2,4,toilet_cat,34.0
+LightGBM,2,4,toilet_cat,31.0
+LightGBM,2,4,toilet_cat,4.0
+LightGBM,2,4,water_cat,48.0
+LightGBM,2,4,water_cat,20.0
+LightGBM,2,4,water_cat,37.0
+LightGBM,2,4,water_cat,6.0
+LightGBM,2,4,fuel_cat,38.0
+LightGBM,2,4,fuel_cat,43.0
+LightGBM,2,4,fuel_cat,35.0
+LightGBM,2,4,fuel_cat,10.0
+LightGBM,2,4,fuel_cat,5.0
+Random Forest,2,5,age_m,0.1368876149427176
+Random Forest,2,5,female,0.02204949647017797
+Random Forest,2,5,birth_size,0.014669925897689612
+Random Forest,2,5,birth_wt,0.04027670640270282
+Random Forest,2,5,birth_order,0.01045805610896603
+Random Forest,2,5,birth_interval,0.027963671749060132
+Random Forest,2,5,anc_cat,0.012549735107230415
+Random Forest,2,5,facility_delivery,0.005282455348605993
+Random Forest,2,5,csection,0.007128498516439157
+Random Forest,2,5,early_bf,0.009016574883362194
+Random Forest,2,5,bf_status,0.006298601475619951
+Random Forest,2,5,bottle,0.007006626880440597
+Random Forest,2,5,fg_flesh,0.0054161650369282275
+Random Forest,2,5,dds,0.02412105014114766
+Random Forest,2,5,bd9,0.023753693277628544
+Random Forest,2,5,suppl_yday,0.0052975058458054145
+Random Forest,2,5,diarrhoea_2w,0.010681298586293015
+Random Forest,2,5,cough_2w,0.01789729164251347
+Random Forest,2,5,breathing_2w,0.011723087074188517
+Random Forest,2,5,wealth,0.040050276658142044
+Random Forest,2,5,urban,0.016292638473380267
+Random Forest,2,5,floor_quality,0.013360339174099362
+Random Forest,2,5,handwash_place,0.01945359104931058
+Random Forest,2,5,hh_size,0.0720007599061048
+Random Forest,2,5,n_under5,0.019396724771678458
+Random Forest,2,5,edu_level,0.059744003322260854
+Random Forest,2,5,wb4,0.12196354043264841
+Random Forest,2,5,cm11,0.028890255505542122
+Random Forest,2,5,division,0.006275850613868131
+Random Forest,2,5,division,0.011757174052250293
+Random Forest,2,5,division,0.013621994590543014
+Random Forest,2,5,division,0.008863786503552734
+Random Forest,2,5,division,0.009809872764109816
+Random Forest,2,5,division,0.010640907035159844
+Random Forest,2,5,division,0.01002851126872927
+Random Forest,2,5,division,0.007887490568637726
+Random Forest,2,5,toilet_cat,0.012900998813621988
+Random Forest,2,5,toilet_cat,0.011092841172202134
+Random Forest,2,5,toilet_cat,0.010186741560421509
+Random Forest,2,5,toilet_cat,0.004168520564347564
+Random Forest,2,5,water_cat,0.01292871790962755
+Random Forest,2,5,water_cat,0.012241225224163719
+Random Forest,2,5,water_cat,0.012452347502356522
+Random Forest,2,5,water_cat,0.0056654012992662615
+Random Forest,2,5,fuel_cat,0.010752865555914324
+Random Forest,2,5,fuel_cat,0.014347342137910274
+Random Forest,2,5,fuel_cat,0.012887156620472283
+Random Forest,2,5,fuel_cat,0.008759324772779862
+Random Forest,2,5,fuel_cat,0.003100744789381034
+LightGBM,2,5,age_m,469.0
+LightGBM,2,5,female,63.0
+LightGBM,2,5,birth_size,47.0
+LightGBM,2,5,birth_wt,191.0
+LightGBM,2,5,birth_order,33.0
+LightGBM,2,5,birth_interval,62.0
+LightGBM,2,5,anc_cat,48.0
+LightGBM,2,5,facility_delivery,14.0
+LightGBM,2,5,csection,50.0
+LightGBM,2,5,early_bf,48.0
+LightGBM,2,5,bf_status,14.0
+LightGBM,2,5,bottle,27.0
+LightGBM,2,5,fg_flesh,14.0
+LightGBM,2,5,dds,86.0
+LightGBM,2,5,bd9,70.0
+LightGBM,2,5,suppl_yday,22.0
+LightGBM,2,5,diarrhoea_2w,29.0
+LightGBM,2,5,cough_2w,56.0
+LightGBM,2,5,breathing_2w,26.0
+LightGBM,2,5,wealth,143.0
+LightGBM,2,5,urban,29.0
+LightGBM,2,5,floor_quality,33.0
+LightGBM,2,5,handwash_place,32.0
+LightGBM,2,5,hh_size,191.0
+LightGBM,2,5,n_under5,18.0
+LightGBM,2,5,edu_level,166.0
+LightGBM,2,5,wb4,416.0
+LightGBM,2,5,cm11,83.0
+LightGBM,2,5,division,14.0
+LightGBM,2,5,division,38.0
+LightGBM,2,5,division,60.0
+LightGBM,2,5,division,5.0
+LightGBM,2,5,division,26.0
+LightGBM,2,5,division,27.0
+LightGBM,2,5,division,23.0
+LightGBM,2,5,division,11.0
+LightGBM,2,5,toilet_cat,32.0
+LightGBM,2,5,toilet_cat,28.0
+LightGBM,2,5,toilet_cat,28.0
+LightGBM,2,5,toilet_cat,7.0
+LightGBM,2,5,water_cat,40.0
+LightGBM,2,5,water_cat,23.0
+LightGBM,2,5,water_cat,39.0
+LightGBM,2,5,water_cat,9.0
+LightGBM,2,5,fuel_cat,27.0
+LightGBM,2,5,fuel_cat,41.0
+LightGBM,2,5,fuel_cat,40.0
+LightGBM,2,5,fuel_cat,2.0
+LightGBM,2,5,fuel_cat,0.0
+Random Forest,3,1,age_m,0.13925050050951734
+Random Forest,3,1,female,0.02237950187235289
+Random Forest,3,1,birth_size,0.014335031511557171
+Random Forest,3,1,birth_wt,0.04276220624828261
+Random Forest,3,1,birth_order,0.010581221886382514
+Random Forest,3,1,birth_interval,0.028011131106003465
+Random Forest,3,1,anc_cat,0.01244350421707881
+Random Forest,3,1,facility_delivery,0.005655582299630964
+Random Forest,3,1,csection,0.007077949975934416
+Random Forest,3,1,early_bf,0.009504675808247402
+Random Forest,3,1,bf_status,0.0067956295074253735
+Random Forest,3,1,bottle,0.0066955930189150385
+Random Forest,3,1,fg_flesh,0.004817764193855306
+Random Forest,3,1,dds,0.022963997141400756
+Random Forest,3,1,bd9,0.02304218130229736
+Random Forest,3,1,suppl_yday,0.0052994818072974355
+Random Forest,3,1,diarrhoea_2w,0.010776478574758379
+Random Forest,3,1,cough_2w,0.017914620762889365
+Random Forest,3,1,breathing_2w,0.011376246683636466
+Random Forest,3,1,wealth,0.04063856513227602
+Random Forest,3,1,urban,0.01703577238157687
+Random Forest,3,1,floor_quality,0.012552675383409307
+Random Forest,3,1,handwash_place,0.018736586332477125
+Random Forest,3,1,hh_size,0.07310403808223102
+Random Forest,3,1,n_under5,0.019773120720255596
+Random Forest,3,1,edu_level,0.058340191819280914
+Random Forest,3,1,wb4,0.11885326799183248
+Random Forest,3,1,cm11,0.03155419814446099
+Random Forest,3,1,division,0.006529020043836108
+Random Forest,3,1,division,0.012515231612518048
+Random Forest,3,1,division,0.014098669646723265
+Random Forest,3,1,division,0.008662922507159382
+Random Forest,3,1,division,0.009214374236583205
+Random Forest,3,1,division,0.010163964759874891
+Random Forest,3,1,division,0.008992670647956648
+Random Forest,3,1,division,0.00783247377242877
+Random Forest,3,1,toilet_cat,0.012483449010121033
+Random Forest,3,1,toilet_cat,0.011330236963398256
+Random Forest,3,1,toilet_cat,0.00987764977212941
+Random Forest,3,1,toilet_cat,0.003440006588908644
+Random Forest,3,1,water_cat,0.013164192202347397
+Random Forest,3,1,water_cat,0.012547551800175211
+Random Forest,3,1,water_cat,0.011874709841146967
+Random Forest,3,1,water_cat,0.005493272560802499
+Random Forest,3,1,fuel_cat,0.011021585019891884
+Random Forest,3,1,fuel_cat,0.014331817599366355
+Random Forest,3,1,fuel_cat,0.013091833848465568
+Random Forest,3,1,fuel_cat,0.00800089906412694
+Random Forest,3,1,fuel_cat,0.003061754086776273
+LightGBM,3,1,age_m,470.0
+LightGBM,3,1,female,70.0
+LightGBM,3,1,birth_size,62.0
+LightGBM,3,1,birth_wt,202.0
+LightGBM,3,1,birth_order,29.0
+LightGBM,3,1,birth_interval,68.0
+LightGBM,3,1,anc_cat,48.0
+LightGBM,3,1,facility_delivery,19.0
+LightGBM,3,1,csection,34.0
+LightGBM,3,1,early_bf,47.0
+LightGBM,3,1,bf_status,10.0
+LightGBM,3,1,bottle,16.0
+LightGBM,3,1,fg_flesh,17.0
+LightGBM,3,1,dds,114.0
+LightGBM,3,1,bd9,91.0
+LightGBM,3,1,suppl_yday,19.0
+LightGBM,3,1,diarrhoea_2w,28.0
+LightGBM,3,1,cough_2w,57.0
+LightGBM,3,1,breathing_2w,28.0
+LightGBM,3,1,wealth,137.0
+LightGBM,3,1,urban,45.0
+LightGBM,3,1,floor_quality,38.0
+LightGBM,3,1,handwash_place,28.0
+LightGBM,3,1,hh_size,202.0
+LightGBM,3,1,n_under5,17.0
+LightGBM,3,1,edu_level,161.0
+LightGBM,3,1,wb4,354.0
+LightGBM,3,1,cm11,86.0
+LightGBM,3,1,division,11.0
+LightGBM,3,1,division,39.0
+LightGBM,3,1,division,54.0
+LightGBM,3,1,division,8.0
+LightGBM,3,1,division,17.0
+LightGBM,3,1,division,27.0
+LightGBM,3,1,division,23.0
+LightGBM,3,1,division,15.0
+LightGBM,3,1,toilet_cat,41.0
+LightGBM,3,1,toilet_cat,29.0
+LightGBM,3,1,toilet_cat,19.0
+LightGBM,3,1,toilet_cat,3.0
+LightGBM,3,1,water_cat,21.0
+LightGBM,3,1,water_cat,27.0
+LightGBM,3,1,water_cat,50.0
+LightGBM,3,1,water_cat,8.0
+LightGBM,3,1,fuel_cat,30.0
+LightGBM,3,1,fuel_cat,47.0
+LightGBM,3,1,fuel_cat,30.0
+LightGBM,3,1,fuel_cat,3.0
+LightGBM,3,1,fuel_cat,1.0
+Random Forest,3,2,age_m,0.1376424838295575
+Random Forest,3,2,female,0.02184694312802823
+Random Forest,3,2,birth_size,0.014128442330174913
+Random Forest,3,2,birth_wt,0.03942904675597614
+Random Forest,3,2,birth_order,0.010602927781867975
+Random Forest,3,2,birth_interval,0.028227960460715757
+Random Forest,3,2,anc_cat,0.012025606675830507
+Random Forest,3,2,facility_delivery,0.0050788231153199555
+Random Forest,3,2,csection,0.006685036849653016
+Random Forest,3,2,early_bf,0.008762704923575605
+Random Forest,3,2,bf_status,0.006057552418545958
+Random Forest,3,2,bottle,0.006518932540689312
+Random Forest,3,2,fg_flesh,0.004717039657827559
+Random Forest,3,2,dds,0.02623710543949236
+Random Forest,3,2,bd9,0.02390393151403442
+Random Forest,3,2,suppl_yday,0.005144540703054757
+Random Forest,3,2,diarrhoea_2w,0.011457968489577707
+Random Forest,3,2,cough_2w,0.01797497177574704
+Random Forest,3,2,breathing_2w,0.012146490258908203
+Random Forest,3,2,wealth,0.040549202199074076
+Random Forest,3,2,urban,0.016084933951796835
+Random Forest,3,2,floor_quality,0.013416682607466961
+Random Forest,3,2,handwash_place,0.019702261385796532
+Random Forest,3,2,hh_size,0.07286335986857959
+Random Forest,3,2,n_under5,0.02020869922059203
+Random Forest,3,2,edu_level,0.05667330170263453
+Random Forest,3,2,wb4,0.12002600912881721
+Random Forest,3,2,cm11,0.03191884861755509
+Random Forest,3,2,division,0.006782866562870151
+Random Forest,3,2,division,0.012502158935833656
+Random Forest,3,2,division,0.013324625356967433
+Random Forest,3,2,division,0.009046691293337027
+Random Forest,3,2,division,0.009782777089619847
+Random Forest,3,2,division,0.009931280347526052
+Random Forest,3,2,division,0.009638059563587608
+Random Forest,3,2,division,0.007165431967844769
+Random Forest,3,2,toilet_cat,0.012701157252042626
+Random Forest,3,2,toilet_cat,0.011361200287151405
+Random Forest,3,2,toilet_cat,0.010429983270915006
+Random Forest,3,2,toilet_cat,0.003943482602415952
+Random Forest,3,2,water_cat,0.012944247001010772
+Random Forest,3,2,water_cat,0.011884277731740688
+Random Forest,3,2,water_cat,0.012487860886175308
+Random Forest,3,2,water_cat,0.0053438626019877075
+Random Forest,3,2,fuel_cat,0.010372703580316008
+Random Forest,3,2,fuel_cat,0.014853595883213047
+Random Forest,3,2,fuel_cat,0.01344341762485468
+Random Forest,3,2,fuel_cat,0.008536769936389292
+Random Forest,3,2,fuel_cat,0.0034917428933111355
+LightGBM,3,2,age_m,449.0
+LightGBM,3,2,female,50.0
+LightGBM,3,2,birth_size,62.0
+LightGBM,3,2,birth_wt,192.0
+LightGBM,3,2,birth_order,27.0
+LightGBM,3,2,birth_interval,64.0
+LightGBM,3,2,anc_cat,52.0
+LightGBM,3,2,facility_delivery,23.0
+LightGBM,3,2,csection,49.0
+LightGBM,3,2,early_bf,55.0
+LightGBM,3,2,bf_status,9.0
+LightGBM,3,2,bottle,18.0
+LightGBM,3,2,fg_flesh,6.0
+LightGBM,3,2,dds,106.0
+LightGBM,3,2,bd9,96.0
+LightGBM,3,2,suppl_yday,17.0
+LightGBM,3,2,diarrhoea_2w,30.0
+LightGBM,3,2,cough_2w,60.0
+LightGBM,3,2,breathing_2w,25.0
+LightGBM,3,2,wealth,125.0
+LightGBM,3,2,urban,47.0
+LightGBM,3,2,floor_quality,38.0
+LightGBM,3,2,handwash_place,38.0
+LightGBM,3,2,hh_size,217.0
+LightGBM,3,2,n_under5,26.0
+LightGBM,3,2,edu_level,151.0
+LightGBM,3,2,wb4,366.0
+LightGBM,3,2,cm11,108.0
+LightGBM,3,2,division,12.0
+LightGBM,3,2,division,42.0
+LightGBM,3,2,division,48.0
+LightGBM,3,2,division,19.0
+LightGBM,3,2,division,27.0
+LightGBM,3,2,division,22.0
+LightGBM,3,2,division,29.0
+LightGBM,3,2,division,14.0
+LightGBM,3,2,toilet_cat,33.0
+LightGBM,3,2,toilet_cat,29.0
+LightGBM,3,2,toilet_cat,19.0
+LightGBM,3,2,toilet_cat,3.0
+LightGBM,3,2,water_cat,30.0
+LightGBM,3,2,water_cat,18.0
+LightGBM,3,2,water_cat,37.0
+LightGBM,3,2,water_cat,5.0
+LightGBM,3,2,fuel_cat,34.0
+LightGBM,3,2,fuel_cat,39.0
+LightGBM,3,2,fuel_cat,23.0
+LightGBM,3,2,fuel_cat,6.0
+LightGBM,3,2,fuel_cat,5.0
+Random Forest,3,3,age_m,0.13727756976469033
+Random Forest,3,3,female,0.021726626490840215
+Random Forest,3,3,birth_size,0.014562586449855452
+Random Forest,3,3,birth_wt,0.0415948941432421
+Random Forest,3,3,birth_order,0.010762587304462185
+Random Forest,3,3,birth_interval,0.029065743508988513
+Random Forest,3,3,anc_cat,0.01139851660349093
+Random Forest,3,3,facility_delivery,0.005513542560457064
+Random Forest,3,3,csection,0.00736083400511551
+Random Forest,3,3,early_bf,0.008872417790010046
+Random Forest,3,3,bf_status,0.005484187998018619
+Random Forest,3,3,bottle,0.007070074990351187
+Random Forest,3,3,fg_flesh,0.005028219548579431
+Random Forest,3,3,dds,0.02427163881461313
+Random Forest,3,3,bd9,0.023762529861024766
+Random Forest,3,3,suppl_yday,0.005443672610023805
+Random Forest,3,3,diarrhoea_2w,0.010486032931523288
+Random Forest,3,3,cough_2w,0.017987123323253962
+Random Forest,3,3,breathing_2w,0.010409766596121967
+Random Forest,3,3,wealth,0.0411814111599939
+Random Forest,3,3,urban,0.017304333450138844
+Random Forest,3,3,floor_quality,0.012986867169232775
+Random Forest,3,3,handwash_place,0.020118425978050188
+Random Forest,3,3,hh_size,0.07056076520469912
+Random Forest,3,3,n_under5,0.018617188101046525
+Random Forest,3,3,edu_level,0.05914218916788667
+Random Forest,3,3,wb4,0.11839740090761786
+Random Forest,3,3,cm11,0.032358371560571295
+Random Forest,3,3,division,0.0065024838917171895
+Random Forest,3,3,division,0.01266646318096026
+Random Forest,3,3,division,0.012879483065996164
+Random Forest,3,3,division,0.008821222731882792
+Random Forest,3,3,division,0.009707902756429262
+Random Forest,3,3,division,0.011082858160182226
+Random Forest,3,3,division,0.008902964722110279
+Random Forest,3,3,division,0.007583069078707897
+Random Forest,3,3,toilet_cat,0.012473903661897521
+Random Forest,3,3,toilet_cat,0.011362006883980869
+Random Forest,3,3,toilet_cat,0.010754897836359696
+Random Forest,3,3,toilet_cat,0.004217065829407311
+Random Forest,3,3,water_cat,0.013659553383376022
+Random Forest,3,3,water_cat,0.012281656728663996
+Random Forest,3,3,water_cat,0.01254352367600891
+Random Forest,3,3,water_cat,0.0058677692885105645
+Random Forest,3,3,fuel_cat,0.011157267472607164
+Random Forest,3,3,fuel_cat,0.014668424522341326
+Random Forest,3,3,fuel_cat,0.012625033448771972
+Random Forest,3,3,fuel_cat,0.008270960294465668
+Random Forest,3,3,fuel_cat,0.0032259713917231914
+LightGBM,3,3,age_m,474.0
+LightGBM,3,3,female,78.0
+LightGBM,3,3,birth_size,49.0
+LightGBM,3,3,birth_wt,182.0
+LightGBM,3,3,birth_order,39.0
+LightGBM,3,3,birth_interval,74.0
+LightGBM,3,3,anc_cat,58.0
+LightGBM,3,3,facility_delivery,19.0
+LightGBM,3,3,csection,43.0
+LightGBM,3,3,early_bf,45.0
+LightGBM,3,3,bf_status,10.0
+LightGBM,3,3,bottle,22.0
+LightGBM,3,3,fg_flesh,12.0
+LightGBM,3,3,dds,93.0
+LightGBM,3,3,bd9,72.0
+LightGBM,3,3,suppl_yday,17.0
+LightGBM,3,3,diarrhoea_2w,34.0
+LightGBM,3,3,cough_2w,39.0
+LightGBM,3,3,breathing_2w,25.0
+LightGBM,3,3,wealth,124.0
+LightGBM,3,3,urban,49.0
+LightGBM,3,3,floor_quality,30.0
+LightGBM,3,3,handwash_place,40.0
+LightGBM,3,3,hh_size,200.0
+LightGBM,3,3,n_under5,19.0
+LightGBM,3,3,edu_level,132.0
+LightGBM,3,3,wb4,365.0
+LightGBM,3,3,cm11,79.0
+LightGBM,3,3,division,14.0
+LightGBM,3,3,division,58.0
+LightGBM,3,3,division,62.0
+LightGBM,3,3,division,11.0
+LightGBM,3,3,division,22.0
+LightGBM,3,3,division,31.0
+LightGBM,3,3,division,26.0
+LightGBM,3,3,division,16.0
+LightGBM,3,3,toilet_cat,30.0
+LightGBM,3,3,toilet_cat,38.0
+LightGBM,3,3,toilet_cat,25.0
+LightGBM,3,3,toilet_cat,3.0
+LightGBM,3,3,water_cat,55.0
+LightGBM,3,3,water_cat,11.0
+LightGBM,3,3,water_cat,45.0
+LightGBM,3,3,water_cat,10.0
+LightGBM,3,3,fuel_cat,31.0
+LightGBM,3,3,fuel_cat,55.0
+LightGBM,3,3,fuel_cat,21.0
+LightGBM,3,3,fuel_cat,9.0
+LightGBM,3,3,fuel_cat,4.0
+Random Forest,3,4,age_m,0.1390110651675745
+Random Forest,3,4,female,0.02189118586595002
+Random Forest,3,4,birth_size,0.01440148380013085
+Random Forest,3,4,birth_wt,0.042655703053326846
+Random Forest,3,4,birth_order,0.010531568370110742
+Random Forest,3,4,birth_interval,0.028933152803725177
+Random Forest,3,4,anc_cat,0.01195215037011912
+Random Forest,3,4,facility_delivery,0.006056834901228917
+Random Forest,3,4,csection,0.006601032217638205
+Random Forest,3,4,early_bf,0.009090449566115594
+Random Forest,3,4,bf_status,0.00663704882021465
+Random Forest,3,4,bottle,0.006896382564430545
+Random Forest,3,4,fg_flesh,0.004724100720932605
+Random Forest,3,4,dds,0.023298083437905088
+Random Forest,3,4,bd9,0.02363950437572336
+Random Forest,3,4,suppl_yday,0.0056228284486983665
+Random Forest,3,4,diarrhoea_2w,0.011007690857927539
+Random Forest,3,4,cough_2w,0.01711774550133331
+Random Forest,3,4,breathing_2w,0.012443929489985725
+Random Forest,3,4,wealth,0.039921614932688594
+Random Forest,3,4,urban,0.017221805989331984
+Random Forest,3,4,floor_quality,0.013212688905426692
+Random Forest,3,4,handwash_place,0.019149865024045244
+Random Forest,3,4,hh_size,0.07231425476570297
+Random Forest,3,4,n_under5,0.02004929561542037
+Random Forest,3,4,edu_level,0.05657441176353039
+Random Forest,3,4,wb4,0.11955566613006259
+Random Forest,3,4,cm11,0.03167324426783429
+Random Forest,3,4,division,0.006286854317995858
+Random Forest,3,4,division,0.012993227118209232
+Random Forest,3,4,division,0.012675952740953145
+Random Forest,3,4,division,0.008554171175912497
+Random Forest,3,4,division,0.009574999564856714
+Random Forest,3,4,division,0.0103034945881447
+Random Forest,3,4,division,0.009821041523867905
+Random Forest,3,4,division,0.007899642501466821
+Random Forest,3,4,toilet_cat,0.012790138681061556
+Random Forest,3,4,toilet_cat,0.011736506174552203
+Random Forest,3,4,toilet_cat,0.010098163842297735
+Random Forest,3,4,toilet_cat,0.004005698927706951
+Random Forest,3,4,water_cat,0.013391904885758747
+Random Forest,3,4,water_cat,0.012735383933869523
+Random Forest,3,4,water_cat,0.011735996680004026
+Random Forest,3,4,water_cat,0.004382571643130849
+Random Forest,3,4,fuel_cat,0.010410391365262285
+Random Forest,3,4,fuel_cat,0.014268779615739479
+Random Forest,3,4,fuel_cat,0.013391092047257152
+Random Forest,3,4,fuel_cat,0.007966469006011235
+Random Forest,3,4,fuel_cat,0.002792731938827278
+LightGBM,3,4,age_m,446.0
+LightGBM,3,4,female,72.0
+LightGBM,3,4,birth_size,54.0
+LightGBM,3,4,birth_wt,189.0
+LightGBM,3,4,birth_order,36.0
+LightGBM,3,4,birth_interval,81.0
+LightGBM,3,4,anc_cat,39.0
+LightGBM,3,4,facility_delivery,19.0
+LightGBM,3,4,csection,31.0
+LightGBM,3,4,early_bf,34.0
+LightGBM,3,4,bf_status,18.0
+LightGBM,3,4,bottle,25.0
+LightGBM,3,4,fg_flesh,13.0
+LightGBM,3,4,dds,94.0
+LightGBM,3,4,bd9,81.0
+LightGBM,3,4,suppl_yday,23.0
+LightGBM,3,4,diarrhoea_2w,33.0
+LightGBM,3,4,cough_2w,61.0
+LightGBM,3,4,breathing_2w,37.0
+LightGBM,3,4,wealth,136.0
+LightGBM,3,4,urban,35.0
+LightGBM,3,4,floor_quality,39.0
+LightGBM,3,4,handwash_place,48.0
+LightGBM,3,4,hh_size,183.0
+LightGBM,3,4,n_under5,22.0
+LightGBM,3,4,edu_level,167.0
+LightGBM,3,4,wb4,404.0
+LightGBM,3,4,cm11,74.0
+LightGBM,3,4,division,12.0
+LightGBM,3,4,division,33.0
+LightGBM,3,4,division,50.0
+LightGBM,3,4,division,11.0
+LightGBM,3,4,division,25.0
+LightGBM,3,4,division,30.0
+LightGBM,3,4,division,23.0
+LightGBM,3,4,division,9.0
+LightGBM,3,4,toilet_cat,26.0
+LightGBM,3,4,toilet_cat,36.0
+LightGBM,3,4,toilet_cat,26.0
+LightGBM,3,4,toilet_cat,9.0
+LightGBM,3,4,water_cat,36.0
+LightGBM,3,4,water_cat,25.0
+LightGBM,3,4,water_cat,41.0
+LightGBM,3,4,water_cat,6.0
+LightGBM,3,4,fuel_cat,23.0
+LightGBM,3,4,fuel_cat,34.0
+LightGBM,3,4,fuel_cat,40.0
+LightGBM,3,4,fuel_cat,7.0
+LightGBM,3,4,fuel_cat,4.0
+Random Forest,3,5,age_m,0.13967366190878253
+Random Forest,3,5,female,0.021964213845527138
+Random Forest,3,5,birth_size,0.013929821435611564
+Random Forest,3,5,birth_wt,0.04152113990520452
+Random Forest,3,5,birth_order,0.010717639928191042
+Random Forest,3,5,birth_interval,0.028713597653098045
+Random Forest,3,5,anc_cat,0.011706169142733116
+Random Forest,3,5,facility_delivery,0.00592181180557605
+Random Forest,3,5,csection,0.007385990669936968
+Random Forest,3,5,early_bf,0.009176972302816036
+Random Forest,3,5,bf_status,0.005155987002754135
+Random Forest,3,5,bottle,0.006721659001345432
+Random Forest,3,5,fg_flesh,0.004875923935893624
+Random Forest,3,5,dds,0.02499440660192366
+Random Forest,3,5,bd9,0.02518184817920692
+Random Forest,3,5,suppl_yday,0.005456234046948474
+Random Forest,3,5,diarrhoea_2w,0.0110879601979215
+Random Forest,3,5,cough_2w,0.017882109077497356
+Random Forest,3,5,breathing_2w,0.01071781515360932
+Random Forest,3,5,wealth,0.039876430999138374
+Random Forest,3,5,urban,0.016947722554554245
+Random Forest,3,5,floor_quality,0.013410342491638942
+Random Forest,3,5,handwash_place,0.020121596067619582
+Random Forest,3,5,hh_size,0.0714650127285441
+Random Forest,3,5,n_under5,0.01931383404250035
+Random Forest,3,5,edu_level,0.058454773955111845
+Random Forest,3,5,wb4,0.12094051331120279
+Random Forest,3,5,cm11,0.02961334726292077
+Random Forest,3,5,division,0.006185567887897444
+Random Forest,3,5,division,0.011450819378367512
+Random Forest,3,5,division,0.014470274342516281
+Random Forest,3,5,division,0.008609742034733367
+Random Forest,3,5,division,0.008737137387145677
+Random Forest,3,5,division,0.010390891934057116
+Random Forest,3,5,division,0.00944923299327851
+Random Forest,3,5,division,0.006802795339849506
+Random Forest,3,5,toilet_cat,0.012433101849761317
+Random Forest,3,5,toilet_cat,0.011225543726460127
+Random Forest,3,5,toilet_cat,0.009994597657872042
+Random Forest,3,5,toilet_cat,0.0028226359221152995
+Random Forest,3,5,water_cat,0.013360067263133532
+Random Forest,3,5,water_cat,0.012648551508539066
+Random Forest,3,5,water_cat,0.012259111498835195
+Random Forest,3,5,water_cat,0.005471478633859779
+Random Forest,3,5,fuel_cat,0.011215051353879424
+Random Forest,3,5,fuel_cat,0.01472034029552308
+Random Forest,3,5,fuel_cat,0.013034665828618286
+Random Forest,3,5,fuel_cat,0.008494759514956025
+Random Forest,3,5,fuel_cat,0.003295098440792973
+LightGBM,3,5,age_m,474.0
+LightGBM,3,5,female,75.0
+LightGBM,3,5,birth_size,57.0
+LightGBM,3,5,birth_wt,180.0
+LightGBM,3,5,birth_order,39.0
+LightGBM,3,5,birth_interval,56.0
+LightGBM,3,5,anc_cat,49.0
+LightGBM,3,5,facility_delivery,23.0
+LightGBM,3,5,csection,32.0
+LightGBM,3,5,early_bf,51.0
+LightGBM,3,5,bf_status,9.0
+LightGBM,3,5,bottle,11.0
+LightGBM,3,5,fg_flesh,9.0
+LightGBM,3,5,dds,92.0
+LightGBM,3,5,bd9,81.0
+LightGBM,3,5,suppl_yday,21.0
+LightGBM,3,5,diarrhoea_2w,33.0
+LightGBM,3,5,cough_2w,52.0
+LightGBM,3,5,breathing_2w,24.0
+LightGBM,3,5,wealth,135.0
+LightGBM,3,5,urban,47.0
+LightGBM,3,5,floor_quality,31.0
+LightGBM,3,5,handwash_place,37.0
+LightGBM,3,5,hh_size,193.0
+LightGBM,3,5,n_under5,19.0
+LightGBM,3,5,edu_level,152.0
+LightGBM,3,5,wb4,361.0
+LightGBM,3,5,cm11,87.0
+LightGBM,3,5,division,13.0
+LightGBM,3,5,division,47.0
+LightGBM,3,5,division,57.0
+LightGBM,3,5,division,8.0
+LightGBM,3,5,division,17.0
+LightGBM,3,5,division,27.0
+LightGBM,3,5,division,27.0
+LightGBM,3,5,division,12.0
+LightGBM,3,5,toilet_cat,42.0
+LightGBM,3,5,toilet_cat,35.0
+LightGBM,3,5,toilet_cat,23.0
+LightGBM,3,5,toilet_cat,0.0
+LightGBM,3,5,water_cat,58.0
+LightGBM,3,5,water_cat,29.0
+LightGBM,3,5,water_cat,33.0
+LightGBM,3,5,water_cat,9.0
+LightGBM,3,5,fuel_cat,35.0
+LightGBM,3,5,fuel_cat,49.0
+LightGBM,3,5,fuel_cat,33.0
+LightGBM,3,5,fuel_cat,15.0
+LightGBM,3,5,fuel_cat,1.0
