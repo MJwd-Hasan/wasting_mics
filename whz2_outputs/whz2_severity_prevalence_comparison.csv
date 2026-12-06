@@ -1,0 +1,19 @@
+Group,Model,Category,Observed weighted (%),Predicted weighted (%)
+All children,Random Forest,Severe wasting,2.516076833459995,0.0
+All children,Random Forest,Moderate wasting,10.36772491459488,0.016386386901628056
+All children,Random Forest,Not wasted,87.11619825194512,99.98361361309837
+All children,LightGBM,Severe wasting,2.516076833459995,0.0
+All children,LightGBM,Moderate wasting,10.36772491459488,0.009784399558566172
+All children,LightGBM,Not wasted,87.11619825194512,99.99021560044146
+Under 2 years,Random Forest,Severe wasting,3.3150925421503525,0.0
+Under 2 years,Random Forest,Moderate wasting,9.039321799985176,0.0407439945670026
+Under 2 years,Random Forest,Not wasted,87.64558565786447,99.95925600543302
+Under 2 years,LightGBM,Severe wasting,3.3150925421503525,0.0
+Under 2 years,LightGBM,Moderate wasting,9.039321799985176,0.024328457813723094
+Under 2 years,LightGBM,Not wasted,87.64558565786447,99.97567154218629
+Age 2 to 4 years,Random Forest,Severe wasting,1.9785453680159972,0.0
+Age 2 to 4 years,Random Forest,Moderate wasting,11.261397548474529,0.0
+Age 2 to 4 years,Random Forest,Not wasted,86.76005708350948,100.0
+Age 2 to 4 years,LightGBM,Severe wasting,1.9785453680159972,0.0
+Age 2 to 4 years,LightGBM,Moderate wasting,11.261397548474529,0.0
+Age 2 to 4 years,LightGBM,Not wasted,86.76005708350948,100.0

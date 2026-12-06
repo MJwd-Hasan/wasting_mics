@@ -1,0 +1,55 @@
+Group,Model,Observed category,Predicted category,Weighted count
+All children,Random Forest,Severe wasting,Severe wasting,0.0
+All children,Random Forest,Severe wasting,Moderate wasting,2.1306329099999997
+All children,Random Forest,Severe wasting,Not wasted,557.6091718679995
+All children,Random Forest,Moderate wasting,Severe wasting,0.0
+All children,Random Forest,Moderate wasting,Moderate wasting,0.96499509
+All children,Random Forest,Moderate wasting,Not wasted,2305.494109223997
+All children,Random Forest,Not wasted,Severe wasting,0.0
+All children,Random Forest,Not wasted,Moderate wasting,0.54977459
+All children,Random Forest,Not wasted,Not wasted,19379.781999892894
+All children,LightGBM,Severe wasting,Severe wasting,0.0
+All children,LightGBM,Severe wasting,Moderate wasting,0.0
+All children,LightGBM,Severe wasting,Not wasted,559.7398047779994
+All children,LightGBM,Moderate wasting,Severe wasting,0.0
+All children,LightGBM,Moderate wasting,Moderate wasting,0.96499509
+All children,LightGBM,Moderate wasting,Not wasted,2305.494109223997
+All children,LightGBM,Not wasted,Severe wasting,0.0
+All children,LightGBM,Not wasted,Moderate wasting,1.21169436
+All children,LightGBM,Not wasted,Not wasted,19379.120080122895
+Under 2 years,Random Forest,Severe wasting,Severe wasting,0.0
+Under 2 years,Random Forest,Severe wasting,Moderate wasting,2.1306329099999997
+Under 2 years,Random Forest,Severe wasting,Not wasted,294.47373952999993
+Under 2 years,Random Forest,Moderate wasting,Severe wasting,0.0
+Under 2 years,Random Forest,Moderate wasting,Moderate wasting,0.96499509
+Under 2 years,Random Forest,Moderate wasting,Not wasted,807.791422922001
+Under 2 years,Random Forest,Not wasted,Severe wasting,0.0
+Under 2 years,Random Forest,Not wasted,Moderate wasting,0.54977459
+Under 2 years,Random Forest,Not wasted,Not wasted,7841.181218030977
+Under 2 years,LightGBM,Severe wasting,Severe wasting,0.0
+Under 2 years,LightGBM,Severe wasting,Moderate wasting,0.0
+Under 2 years,LightGBM,Severe wasting,Not wasted,296.6043724399999
+Under 2 years,LightGBM,Moderate wasting,Severe wasting,0.0
+Under 2 years,LightGBM,Moderate wasting,Moderate wasting,0.96499509
+Under 2 years,LightGBM,Moderate wasting,Not wasted,807.791422922001
+Under 2 years,LightGBM,Not wasted,Severe wasting,0.0
+Under 2 years,LightGBM,Not wasted,Moderate wasting,1.21169436
+Under 2 years,LightGBM,Not wasted,Not wasted,7840.519298260977
+Age 2 to 4 years,Random Forest,Severe wasting,Severe wasting,0.0
+Age 2 to 4 years,Random Forest,Severe wasting,Moderate wasting,0.0
+Age 2 to 4 years,Random Forest,Severe wasting,Not wasted,263.13543233800004
+Age 2 to 4 years,Random Forest,Moderate wasting,Severe wasting,0.0
+Age 2 to 4 years,Random Forest,Moderate wasting,Moderate wasting,0.0
+Age 2 to 4 years,Random Forest,Moderate wasting,Not wasted,1497.7026863020012
+Age 2 to 4 years,Random Forest,Not wasted,Severe wasting,0.0
+Age 2 to 4 years,Random Forest,Not wasted,Moderate wasting,0.0
+Age 2 to 4 years,Random Forest,Not wasted,Not wasted,11538.600781861998
+Age 2 to 4 years,LightGBM,Severe wasting,Severe wasting,0.0
+Age 2 to 4 years,LightGBM,Severe wasting,Moderate wasting,0.0
+Age 2 to 4 years,LightGBM,Severe wasting,Not wasted,263.13543233800004
+Age 2 to 4 years,LightGBM,Moderate wasting,Severe wasting,0.0
+Age 2 to 4 years,LightGBM,Moderate wasting,Moderate wasting,0.0
+Age 2 to 4 years,LightGBM,Moderate wasting,Not wasted,1497.7026863020012
+Age 2 to 4 years,LightGBM,Not wasted,Severe wasting,0.0
+Age 2 to 4 years,LightGBM,Not wasted,Moderate wasting,0.0
+Age 2 to 4 years,LightGBM,Not wasted,Not wasted,11538.600781861998

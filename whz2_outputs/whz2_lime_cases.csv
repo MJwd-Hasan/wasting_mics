@@ -1,0 +1,7 @@
+Model,Observed outcome group,Observed WHZ2,Predicted WHZ2,Prediction error,LIME HTML
+Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,3.0489,random_forest_lime_severe_wasting_observed_whz2_lt__3.html
+Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,1.0543999999999993,random_forest_lime_moderate_wasting__3_lt_observed_whz2_lt__2.html
+Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,-0.05049999999999999,random_forest_lime_not_wasted_observed_whz2_ge__2.html
+LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,2.886085652750299,lightgbm_lime_severe_wasting_observed_whz2_lt__3.html
+LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,1.2963776194665182,lightgbm_lime_moderate_wasting__3_lt_observed_whz2_lt__2.html
+LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,-0.08699149213024426,lightgbm_lime_not_wasted_observed_whz2_ge__2.html

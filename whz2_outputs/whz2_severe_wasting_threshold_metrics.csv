@@ -1,0 +1,7 @@
+Group,Model,Weighted sensitivity,Weighted specificity,Weighted precision,Actual severe prevalence (%),Predicted severe prevalence (%),Weighted false negatives,Weighted false positives
+All children,Random Forest,0.0,1.0,,2.5160768334599752,0.0,559.7398047779994,0.0
+All children,LightGBM,0.0,1.0,,2.5160768334599752,0.0,559.7398047779994,0.0
+Under 2 years,Random Forest,0.0,1.0,,3.3150925421503543,0.0,296.6043724399999,0.0
+Under 2 years,LightGBM,0.0,1.0,,3.3150925421503543,0.0,296.6043724399999,0.0
+Age 2 to 4 years,Random Forest,0.0,1.0,,1.978545368016,0.0,263.13543233800004,0.0
+Age 2 to 4 years,LightGBM,0.0,1.0,,1.978545368016,0.0,263.13543233800004,0.0
