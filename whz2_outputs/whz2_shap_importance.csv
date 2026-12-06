@@ -1,50 +1,99 @@
 Model,Encoded feature,Mean absolute SHAP (WHZ2 units)
-LightGBM,num__age_m,0.14429852350100408
-LightGBM,num__female,0.015829596576063067
-LightGBM,num__birth_size,0.014548665546061476
-LightGBM,num__birth_wt,0.02617035181259954
-LightGBM,num__birth_order,0.021097252203790672
-LightGBM,num__birth_interval,0.00848884457135218
-LightGBM,num__anc_cat,0.014104342830575357
-LightGBM,num__facility_delivery,0.003164025606962544
-LightGBM,num__csection,0.014558550794641023
-LightGBM,num__early_bf,0.012125403747193557
-LightGBM,num__bf_status,0.0015361543619164888
-LightGBM,num__bottle,0.002604318642181473
-LightGBM,num__fg_flesh,0.0023639442813964697
-LightGBM,num__dds,0.01364474555470862
-LightGBM,num__bd9,0.015185623211276669
-LightGBM,num__suppl_yday,0.004491229754435457
-LightGBM,num__diarrhoea_2w,0.013111452338032906
-LightGBM,num__cough_2w,0.027417200149856095
-LightGBM,num__breathing_2w,0.0021341334021120323
-LightGBM,num__wealth,0.05353730980656535
-LightGBM,num__urban,0.007298954378162915
-LightGBM,num__floor_quality,0.009712535972510978
-LightGBM,num__handwash_place,0.008405701696085389
-LightGBM,num__hh_size,0.02719226581124381
-LightGBM,num__n_under5,0.012050916801891923
-LightGBM,num__edu_level,0.03568253956230275
-LightGBM,num__wb4,0.02529446798562205
-LightGBM,num__cm11,0.019009974306855842
-LightGBM,cat__division_1,0.011498625519178554
-LightGBM,cat__division_2,0.011568686197830927
-LightGBM,cat__division_3,0.05898497374088724
-LightGBM,cat__division_4,0.002186179489498501
-LightGBM,cat__division_5,0.002407059583089906
-LightGBM,cat__division_6,0.005795609586878831
-LightGBM,cat__division_7,0.007156562864379638
-LightGBM,cat__division_8,0.0008481635528636006
-LightGBM,cat__toilet_cat_0,0.005245113312709845
-LightGBM,cat__toilet_cat_1,0.0037439847312434704
-LightGBM,cat__toilet_cat_2,0.0034444070971643044
-LightGBM,cat__toilet_cat_3,0.00034183230033765235
-LightGBM,cat__water_cat_0,0.005037322171962236
-LightGBM,cat__water_cat_1,0.0055742315362067515
-LightGBM,cat__water_cat_2,0.007907056718148552
-LightGBM,cat__water_cat_3,0.00886709814259211
-LightGBM,cat__fuel_cat_0,0.01018729173612746
-LightGBM,cat__fuel_cat_1,0.003036119731649707
-LightGBM,cat__fuel_cat_2,0.005618901107480572
-LightGBM,cat__fuel_cat_3,0.0011356635916084398
-LightGBM,cat__fuel_cat_4,0.0014594427420961463
+Random Forest,num__age_m,0.13324079572680061
+Random Forest,num__female,0.005981872094766982
+Random Forest,num__birth_size,0.007209597732023051
+Random Forest,num__birth_wt,0.022523810870693724
+Random Forest,num__birth_order,0.005223706546010268
+Random Forest,num__birth_interval,0.005890164546474646
+Random Forest,num__anc_cat,0.011917951589094887
+Random Forest,num__facility_delivery,0.002835814432096986
+Random Forest,num__csection,0.0073148463487714985
+Random Forest,num__early_bf,0.002854096007164266
+Random Forest,num__bf_status,0.0010256554576814003
+Random Forest,num__bottle,0.0015774777272054914
+Random Forest,num__fg_flesh,0.0016585800425065788
+Random Forest,num__dds,0.006069664938836812
+Random Forest,num__bd9,0.0071848719699756595
+Random Forest,num__suppl_yday,0.001588054303445194
+Random Forest,num__diarrhoea_2w,0.003439940617328443
+Random Forest,num__cough_2w,0.01033094281034996
+Random Forest,num__breathing_2w,0.0013560702299051407
+Random Forest,num__wealth,0.05733949752934424
+Random Forest,num__urban,0.004189572011089629
+Random Forest,num__floor_quality,0.005085670871623686
+Random Forest,num__handwash_place,0.003996307189451066
+Random Forest,num__hh_size,0.013308682787945836
+Random Forest,num__n_under5,0.008617823648718353
+Random Forest,num__edu_level,0.031022441369632822
+Random Forest,num__wb4,0.010802747661732046
+Random Forest,num__cm11,0.006199970883542447
+Random Forest,cat__division_1,0.0023011843561932333
+Random Forest,cat__division_2,0.007561309592328822
+Random Forest,cat__division_3,0.05484817535086608
+Random Forest,cat__division_4,0.0021461823415911954
+Random Forest,cat__division_5,0.0012920437884529387
+Random Forest,cat__division_6,0.002601885608276542
+Random Forest,cat__division_7,0.0018853175340118585
+Random Forest,cat__division_8,0.001070276198674587
+Random Forest,cat__toilet_cat_0,0.0034611443815883852
+Random Forest,cat__toilet_cat_1,0.002146537879760446
+Random Forest,cat__toilet_cat_2,0.0012215778276489615
+Random Forest,cat__toilet_cat_3,5.944062584913467e-05
+Random Forest,cat__water_cat_0,0.0026658423050494634
+Random Forest,cat__water_cat_1,0.004574887490987757
+Random Forest,cat__water_cat_2,0.0035010095183013352
+Random Forest,cat__water_cat_3,0.0010359279987903508
+Random Forest,cat__fuel_cat_0,0.005214937270385012
+Random Forest,cat__fuel_cat_1,0.001891984990648978
+Random Forest,cat__fuel_cat_2,0.001776691723086757
+Random Forest,cat__fuel_cat_3,0.0005629407561456171
+Random Forest,cat__fuel_cat_4,0.0005141820388280013
+LightGBM,num__age_m,0.12375616828823242
+LightGBM,num__female,0.01108223297522182
+LightGBM,num__birth_size,0.01012590035481298
+LightGBM,num__birth_wt,0.026652975130376486
+LightGBM,num__birth_order,0.007511877317783431
+LightGBM,num__birth_interval,0.005741029113685425
+LightGBM,num__anc_cat,0.015707241696340746
+LightGBM,num__facility_delivery,0.0015648402628515533
+LightGBM,num__csection,0.01091431866806428
+LightGBM,num__early_bf,0.004299064916318456
+LightGBM,num__bf_status,0.00167892308741587
+LightGBM,num__bottle,0.0009247607493677299
+LightGBM,num__fg_flesh,0.0006584991287866912
+LightGBM,num__dds,0.014650853033048703
+LightGBM,num__bd9,0.011720066693918549
+LightGBM,num__suppl_yday,0.004465478293301811
+LightGBM,num__diarrhoea_2w,0.010186761280242535
+LightGBM,num__cough_2w,0.022310692145477942
+LightGBM,num__breathing_2w,0.0008583916850687591
+LightGBM,num__wealth,0.0441672951485631
+LightGBM,num__urban,0.002901790738605391
+LightGBM,num__floor_quality,0.009264414287188622
+LightGBM,num__handwash_place,0.006757163022500817
+LightGBM,num__hh_size,0.022950166124103864
+LightGBM,num__n_under5,0.006668873187712956
+LightGBM,num__edu_level,0.035586108554072356
+LightGBM,num__wb4,0.013474963762847434
+LightGBM,num__cm11,0.006749253347275042
+LightGBM,cat__division_1,0.0038296447030291623
+LightGBM,cat__division_2,0.004827892015727385
+LightGBM,cat__division_3,0.05055870889340499
+LightGBM,cat__division_4,0.0029355079752773844
+LightGBM,cat__division_5,0.0007709045912245826
+LightGBM,cat__division_6,0.0032416909802377627
+LightGBM,cat__division_7,0.007120385159089589
+LightGBM,cat__division_8,0.00013890845444135863
+LightGBM,cat__toilet_cat_0,0.004475200598620479
+LightGBM,cat__toilet_cat_1,0.0012280289612231173
+LightGBM,cat__toilet_cat_2,0.0011816988019872955
+LightGBM,cat__toilet_cat_3,3.1007831043098124e-05
+LightGBM,cat__water_cat_0,0.001330313214867298
+LightGBM,cat__water_cat_1,0.002341034486441156
+LightGBM,cat__water_cat_2,0.005234845383614206
+LightGBM,cat__water_cat_3,0.0034625113876221173
+LightGBM,cat__fuel_cat_0,0.007422870028427644
+LightGBM,cat__fuel_cat_1,0.0008862742702064375
+LightGBM,cat__fuel_cat_2,0.0009926915523234743
+LightGBM,cat__fuel_cat_3,0.00022233854297276894
+LightGBM,cat__fuel_cat_4,0.00016092003961966833

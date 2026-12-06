@@ -1,0 +1,226 @@
+Model,repeat,fold,Parameter,Importance
+Random Forest,1,1,max_features,0.5658765126767569
+Random Forest,1,1,min_samples_split,0.3726002981260212
+Random Forest,1,1,n_estimators,0.05766781543475649
+Random Forest,1,1,max_depth,0.0024575320519911142
+Random Forest,1,1,min_samples_leaf,0.0011213998904126465
+Random Forest,1,1,bootstrap,0.0002764418200617014
+LightGBM,1,1,learning_rate,0.3388130590482955
+LightGBM,1,1,colsample_bytree,0.29334976103317045
+LightGBM,1,1,reg_lambda,0.16563939849580558
+LightGBM,1,1,num_leaves,0.11150455395236433
+LightGBM,1,1,min_child_samples,0.06195866001559877
+LightGBM,1,1,n_estimators,0.014632880616154814
+LightGBM,1,1,subsample,0.010105591446075288
+LightGBM,1,1,reg_alpha,0.0034368019674151824
+LightGBM,1,1,max_depth,0.0005592934251201361
+Random Forest,1,2,max_features,0.5213106028389635
+Random Forest,1,2,min_samples_leaf,0.2540905496680518
+Random Forest,1,2,n_estimators,0.20432013072669614
+Random Forest,1,2,min_samples_split,0.012964268618070417
+Random Forest,1,2,max_depth,0.005668276393945989
+Random Forest,1,2,bootstrap,0.001646171754272175
+LightGBM,1,2,min_child_samples,0.31250282799472745
+LightGBM,1,2,reg_lambda,0.16589906310030636
+LightGBM,1,2,n_estimators,0.1496316298015633
+LightGBM,1,2,num_leaves,0.14340455938688232
+LightGBM,1,2,subsample,0.0802624158009565
+LightGBM,1,2,colsample_bytree,0.05447090924487839
+LightGBM,1,2,learning_rate,0.04945866323394216
+LightGBM,1,2,reg_alpha,0.04409270270614993
+LightGBM,1,2,max_depth,0.0002772287305936312
+Random Forest,1,3,max_features,0.806353290422121
+Random Forest,1,3,n_estimators,0.07407477667173734
+Random Forest,1,3,min_samples_split,0.05703790500071519
+Random Forest,1,3,min_samples_leaf,0.043690239396533714
+Random Forest,1,3,max_depth,0.01675158943941202
+Random Forest,1,3,bootstrap,0.0020921990694807123
+LightGBM,1,3,min_child_samples,0.47614866788574056
+LightGBM,1,3,num_leaves,0.15775773157525655
+LightGBM,1,3,colsample_bytree,0.13127150015219627
+LightGBM,1,3,subsample,0.11781033281402192
+LightGBM,1,3,learning_rate,0.04953087500154965
+LightGBM,1,3,n_estimators,0.04602219463232057
+LightGBM,1,3,reg_lambda,0.011610736568504138
+LightGBM,1,3,reg_alpha,0.009737112503257369
+LightGBM,1,3,max_depth,0.00011084886715302055
+Random Forest,1,4,max_features,0.452416425816629
+Random Forest,1,4,min_samples_split,0.3650838872584707
+Random Forest,1,4,n_estimators,0.16349559924662713
+Random Forest,1,4,max_depth,0.01648651741340083
+Random Forest,1,4,min_samples_leaf,0.0023477378895746014
+Random Forest,1,4,bootstrap,0.00016983237529770185
+LightGBM,1,4,min_child_samples,0.24946963611738168
+LightGBM,1,4,colsample_bytree,0.18613498959138539
+LightGBM,1,4,reg_lambda,0.1636823538320917
+LightGBM,1,4,reg_alpha,0.16187729852799898
+LightGBM,1,4,learning_rate,0.11362548814168315
+LightGBM,1,4,n_estimators,0.08705236496590173
+LightGBM,1,4,subsample,0.021571278841795268
+LightGBM,1,4,num_leaves,0.016377033739105457
+LightGBM,1,4,max_depth,0.00020955624265654938
+Random Forest,1,5,n_estimators,0.6380860500207655
+Random Forest,1,5,min_samples_leaf,0.21442217536915154
+Random Forest,1,5,max_features,0.10169217051676983
+Random Forest,1,5,min_samples_split,0.04038497160732021
+Random Forest,1,5,max_depth,0.0035217043309356023
+Random Forest,1,5,bootstrap,0.0018929281550573067
+LightGBM,1,5,learning_rate,0.4076001409427099
+LightGBM,1,5,subsample,0.331206471710487
+LightGBM,1,5,n_estimators,0.1375184312156053
+LightGBM,1,5,colsample_bytree,0.10572078411060346
+LightGBM,1,5,reg_lambda,0.007767278751788846
+LightGBM,1,5,min_child_samples,0.004867690823979944
+LightGBM,1,5,num_leaves,0.003270980487042047
+LightGBM,1,5,max_depth,0.0017172243864118733
+LightGBM,1,5,reg_alpha,0.000330997571371579
+Random Forest,2,1,max_features,0.3668978299056758
+Random Forest,2,1,min_samples_split,0.2687419829079607
+Random Forest,2,1,min_samples_leaf,0.203007843785319
+Random Forest,2,1,n_estimators,0.15105160401198114
+Random Forest,2,1,max_depth,0.008874267290689908
+Random Forest,2,1,bootstrap,0.00142647209837353
+LightGBM,2,1,num_leaves,0.6441574244324092
+LightGBM,2,1,reg_lambda,0.21400097808923668
+LightGBM,2,1,learning_rate,0.04238476127820892
+LightGBM,2,1,n_estimators,0.02817443480603608
+LightGBM,2,1,subsample,0.024493697078854192
+LightGBM,2,1,colsample_bytree,0.02279289688050628
+LightGBM,2,1,reg_alpha,0.02123099141738351
+LightGBM,2,1,min_child_samples,0.0018853919342114232
+LightGBM,2,1,max_depth,0.0008794240831537806
+Random Forest,2,2,min_samples_split,0.544031050357883
+Random Forest,2,2,min_samples_leaf,0.26157032218682286
+Random Forest,2,2,n_estimators,0.15339222849172235
+Random Forest,2,2,max_features,0.039863138756520554
+Random Forest,2,2,max_depth,0.0008419627848031019
+Random Forest,2,2,bootstrap,0.000301297422248142
+LightGBM,2,2,colsample_bytree,0.24082329488696633
+LightGBM,2,2,subsample,0.2277756531678706
+LightGBM,2,2,learning_rate,0.12449214437966022
+LightGBM,2,2,n_estimators,0.12277795336335659
+LightGBM,2,2,num_leaves,0.09773689032547851
+LightGBM,2,2,min_child_samples,0.08987947843039153
+LightGBM,2,2,reg_alpha,0.0662666207741495
+LightGBM,2,2,reg_lambda,0.030031615169734797
+LightGBM,2,2,max_depth,0.00021634950239197778
+Random Forest,2,3,max_features,0.4346231480872687
+Random Forest,2,3,min_samples_leaf,0.248695420278606
+Random Forest,2,3,n_estimators,0.23242200935220828
+Random Forest,2,3,min_samples_split,0.07718767634210547
+Random Forest,2,3,max_depth,0.005977590223039173
+Random Forest,2,3,bootstrap,0.001094155716772341
+LightGBM,2,3,num_leaves,0.3000059076239983
+LightGBM,2,3,learning_rate,0.2985240779015914
+LightGBM,2,3,reg_lambda,0.2561347021643376
+LightGBM,2,3,min_child_samples,0.12429719300158676
+LightGBM,2,3,n_estimators,0.006405934172197053
+LightGBM,2,3,subsample,0.0050952050663728545
+LightGBM,2,3,colsample_bytree,0.004729580498628206
+LightGBM,2,3,reg_alpha,0.003467446336710001
+LightGBM,2,3,max_depth,0.0013399532345777668
+Random Forest,2,4,max_features,0.8047314147789792
+Random Forest,2,4,min_samples_leaf,0.1492209533101637
+Random Forest,2,4,min_samples_split,0.02224400740431347
+Random Forest,2,4,n_estimators,0.019106290905702563
+Random Forest,2,4,max_depth,0.004517333009529791
+Random Forest,2,4,bootstrap,0.00018000059131128895
+LightGBM,2,4,subsample,0.49731248208914064
+LightGBM,2,4,num_leaves,0.14586013646344184
+LightGBM,2,4,colsample_bytree,0.11975520539883736
+LightGBM,2,4,reg_alpha,0.08177802033731854
+LightGBM,2,4,learning_rate,0.06553324413478386
+LightGBM,2,4,min_child_samples,0.06310101268843304
+LightGBM,2,4,n_estimators,0.012741361371522089
+LightGBM,2,4,reg_lambda,0.010220098838587995
+LightGBM,2,4,max_depth,0.0036984386779347284
+Random Forest,2,5,max_features,0.811495305221046
+Random Forest,2,5,min_samples_leaf,0.15156551302523186
+Random Forest,2,5,min_samples_split,0.028177182686327292
+Random Forest,2,5,n_estimators,0.006080633744100152
+Random Forest,2,5,bootstrap,0.0017881962402744582
+Random Forest,2,5,max_depth,0.0008931690830203728
+LightGBM,2,5,subsample,0.4634475044614594
+LightGBM,2,5,num_leaves,0.21863979603769462
+LightGBM,2,5,colsample_bytree,0.16072542292974867
+LightGBM,2,5,n_estimators,0.12710005425895693
+LightGBM,2,5,reg_alpha,0.011340210875027358
+LightGBM,2,5,learning_rate,0.007360910102138712
+LightGBM,2,5,min_child_samples,0.005380275212911327
+LightGBM,2,5,max_depth,0.0030364243290373623
+LightGBM,2,5,reg_lambda,0.002969401793025538
+Random Forest,3,1,n_estimators,0.657993836442985
+Random Forest,3,1,max_features,0.27839578512375884
+Random Forest,3,1,min_samples_leaf,0.04044066351490752
+Random Forest,3,1,min_samples_split,0.018102363830158112
+Random Forest,3,1,max_depth,0.0037318897373261185
+Random Forest,3,1,bootstrap,0.001335461350864344
+LightGBM,3,1,num_leaves,0.30034045598254294
+LightGBM,3,1,n_estimators,0.23009949824586426
+LightGBM,3,1,learning_rate,0.22276082203525369
+LightGBM,3,1,reg_lambda,0.1432437409636843
+LightGBM,3,1,subsample,0.04999758286100196
+LightGBM,3,1,min_child_samples,0.02886780143546191
+LightGBM,3,1,reg_alpha,0.022627857161420406
+LightGBM,3,1,colsample_bytree,0.0015223291261466825
+LightGBM,3,1,max_depth,0.0005399121886237897
+Random Forest,3,2,n_estimators,0.8242826805302164
+Random Forest,3,2,min_samples_split,0.09986082794589783
+Random Forest,3,2,max_features,0.04896015412196392
+Random Forest,3,2,min_samples_leaf,0.015529353099381422
+Random Forest,3,2,bootstrap,0.008138506467485927
+Random Forest,3,2,max_depth,0.0032284778350544865
+LightGBM,3,2,num_leaves,0.6238057798029923
+LightGBM,3,2,reg_lambda,0.23754063619316965
+LightGBM,3,2,n_estimators,0.07816044231953775
+LightGBM,3,2,subsample,0.03764286132449236
+LightGBM,3,2,learning_rate,0.014484490803773665
+LightGBM,3,2,reg_alpha,0.004182938321278702
+LightGBM,3,2,min_child_samples,0.0021700411095045397
+LightGBM,3,2,colsample_bytree,0.0015190437103032766
+LightGBM,3,2,max_depth,0.0004937664149477962
+Random Forest,3,3,min_samples_leaf,0.3973270692505981
+Random Forest,3,3,n_estimators,0.23587376389104583
+Random Forest,3,3,min_samples_split,0.19712664988521914
+Random Forest,3,3,max_features,0.16499629591775233
+Random Forest,3,3,max_depth,0.004203391716093667
+Random Forest,3,3,bootstrap,0.00047282933929091765
+LightGBM,3,3,reg_lambda,0.2930737215619855
+LightGBM,3,3,n_estimators,0.2140540660241
+LightGBM,3,3,learning_rate,0.1488467939116514
+LightGBM,3,3,subsample,0.13342510186992976
+LightGBM,3,3,min_child_samples,0.13076431666629973
+LightGBM,3,3,colsample_bytree,0.07259904436962118
+LightGBM,3,3,num_leaves,0.0036937872847831133
+LightGBM,3,3,reg_alpha,0.003468932461257864
+LightGBM,3,3,max_depth,7.423585037154984e-05
+Random Forest,3,4,max_features,0.4624723396227025
+Random Forest,3,4,n_estimators,0.3048455826553298
+Random Forest,3,4,min_samples_split,0.155757368951877
+Random Forest,3,4,min_samples_leaf,0.06606290009636953
+Random Forest,3,4,bootstrap,0.00822559071410789
+Random Forest,3,4,max_depth,0.002636217959613311
+LightGBM,3,4,learning_rate,0.6508411937261886
+LightGBM,3,4,colsample_bytree,0.13459292535445802
+LightGBM,3,4,n_estimators,0.119880661902925
+LightGBM,3,4,reg_alpha,0.06025760688843416
+LightGBM,3,4,reg_lambda,0.011680887897833217
+LightGBM,3,4,min_child_samples,0.011645163127545339
+LightGBM,3,4,num_leaves,0.00526971632633798
+LightGBM,3,4,subsample,0.0032540116534567217
+LightGBM,3,4,max_depth,0.0025778331228209334
+Random Forest,3,5,min_samples_leaf,0.345828614230231
+Random Forest,3,5,max_features,0.25454276626878325
+Random Forest,3,5,n_estimators,0.22155201624819745
+Random Forest,3,5,min_samples_split,0.16730563205965537
+Random Forest,3,5,max_depth,0.006467870948604077
+Random Forest,3,5,bootstrap,0.00430310024452889
+LightGBM,3,5,min_child_samples,0.3280913520808326
+LightGBM,3,5,subsample,0.3041312347794609
+LightGBM,3,5,n_estimators,0.11798945724121157
+LightGBM,3,5,learning_rate,0.08771367911576823
+LightGBM,3,5,reg_lambda,0.06803344756406414
+LightGBM,3,5,colsample_bytree,0.05102896675418746
+LightGBM,3,5,reg_alpha,0.0264162991182494
+LightGBM,3,5,num_leaves,0.01372419248676894
+LightGBM,3,5,max_depth,0.00287137085945661

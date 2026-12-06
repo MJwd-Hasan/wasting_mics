@@ -1,7 +1,7 @@
-Model,Observed outcome group,Observed WHZ2,Predicted WHZ2,Prediction error,LIME HTML
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,3.0489,random_forest_lime_severe_wasting_observed_whz2_lt__3.html
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,1.0543999999999993,random_forest_lime_moderate_wasting__3_lt_observed_whz2_lt__2.html
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,-0.05049999999999999,random_forest_lime_not_wasted_observed_whz2_ge__2.html
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,2.886085652750299,lightgbm_lime_severe_wasting_observed_whz2_lt__3.html
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,1.2963776194665182,lightgbm_lime_moderate_wasting__3_lt_observed_whz2_lt__2.html
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,-0.08699149213024426,lightgbm_lime_not_wasted_observed_whz2_ge__2.html
+Model,Observed WHZ2 group,Observed WHZ2,Predicted WHZ2,Prediction error,LIME HTML
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,0.8250831427846481,random_forest_lime_lower_observed_whz2_third.html
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,-0.05609818938982725,random_forest_lime_middle_observed_whz2_third.html
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,-1.04013118631198,random_forest_lime_upper_observed_whz2_third.html
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,0.832412398229715,lightgbm_lime_lower_observed_whz2_third.html
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,0.014273798228808365,lightgbm_lime_middle_observed_whz2_third.html
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,-1.0799850789339687,lightgbm_lime_upper_observed_whz2_third.html

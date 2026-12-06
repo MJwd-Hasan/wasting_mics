@@ -1,91 +1,91 @@
-Model,Observed outcome group,Observed WHZ2,Predicted WHZ2,LIME rule,Contribution to predicted WHZ2
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,num__age_m <= -0.79,0.3579422642973689
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,cat__division_3 <= 0.00,-0.1484092515224821
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,num__birth_size <= -0.08,0.12854523106272872
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,num__birth_wt <= 0.05,-0.11373725126390327
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,cat__water_cat_3 <= 0.00,0.07158017443074959
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,0.12 < num__wealth <= 0.84,0.06832199702545992
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,num__n_under5 <= -0.55,-0.051453206142735235
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,num__cough_2w <= -0.62,0.05108990042378645
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,num__bottle <= -0.32,-0.04294171088796968
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,num__bd9 <= -0.03,0.04194638573474814
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,cat__division_1 <= 0.00,-0.03659945430121372
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,cat__division_7 <= 0.00,0.03545867032280668
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,cat__fuel_cat_0 <= 0.00,-0.03344642174951199
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,0.06 < num__handwash_place <= 0.49,-0.0325816716273643
-Random Forest,Severe wasting (observed WHZ2 < -3),-3.62,-0.5710999999999999,num__suppl_yday <= -0.22,0.032311927475529925
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,num__age_m > 0.63,-0.2019135209743947
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,num__birth_size <= -0.08,0.1491227608369837
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,cat__division_3 <= 0.00,-0.13617079148355626
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,num__edu_level > 0.34,0.12152758452882496
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,num__birth_wt <= 0.05,-0.11230414615276155
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,-1.31 < num__wealth <= 0.12,-0.11149003419694745
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,cat__water_cat_3 <= 0.00,0.07705504261017002
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,cat__division_1 <= 0.00,-0.05438824835090039
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,num__suppl_yday <= -0.22,0.04931271228074629
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,num__diarrhoea_2w <= -0.27,0.045116920942090306
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,num__n_under5 <= -0.55,-0.04147601473051376
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,cat__water_cat_2 <= 0.00,0.04102001114795714
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,cat__division_8 <= 0.00,-0.04017514266867726
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,cat__fuel_cat_3 <= 0.00,-0.03965446066760383
-Random Forest,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-1.2356000000000007,0.00 < cat__fuel_cat_2 <= 1.00,0.031348834704252634
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,num__age_m <= -0.79,0.34408206850725853
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,cat__division_3 <= 0.00,-0.14686048398178803
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,num__birth_size <= -0.08,0.12479561383214038
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,num__birth_wt > 0.05,0.12011643033299593
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,-1.31 < num__wealth <= 0.12,-0.08721759286127363
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,cat__water_cat_3 <= 0.00,0.08128122653989028
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,num__n_under5 <= -0.55,-0.036255625195680666
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,num__bottle > -0.32,0.034546564604802245
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,num__cough_2w <= -0.62,0.0331203601610943
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,cat__division_1 <= 0.00,-0.03129790706668825
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,num__fg_flesh <= -0.40,-0.031118181306851945
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,num__bd9 <= -0.03,0.02957583685040553
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,num__wb4 > 0.43,0.026664411182977257
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,cat__water_cat_2 <= 0.00,0.02645950582478144
-Random Forest,Not wasted (observed WHZ2 >= -2),-0.69,-0.7404999999999999,num__diarrhoea_2w > -0.27,-0.023412172757403784
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,num__age_m <= -0.79,0.2292808709041375
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,num__birth_size <= -0.08,0.1859363897887978
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,cat__water_cat_3 <= 0.00,0.1374417230839162
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,num__cough_2w <= -0.62,0.13296263778585793
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,num__suppl_yday <= -0.22,0.13036337483498178
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,num__diarrhoea_2w <= -0.27,0.11592225530131
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,cat__division_3 <= 0.00,-0.08854353452006314
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,num__birth_wt <= 0.05,-0.08364420419747863
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,num__female <= -0.97,-0.07530101478166322
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,0.12 < num__wealth <= 0.84,0.07351852288627223
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,cat__division_1 <= 0.00,-0.07273093808415347
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,num__anc_cat <= -0.32,-0.06938422384305279
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,-1.17 < num__birth_order <= 0.43,-0.06716031196902547
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,num__hh_size > 0.30,0.05789975139256593
-LightGBM,Severe wasting (observed WHZ2 < -3),-3.62,-0.733914347249701,-0.38 < num__wb4 <= 0.43,-0.05131870247089251
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,num__birth_size <= -0.08,0.19301543109780828
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,num__age_m > 0.63,-0.1722895250702398
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,cat__water_cat_3 <= 0.00,0.15184782218981405
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,num__edu_level > 0.34,0.13298810913507883
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,num__diarrhoea_2w <= -0.27,0.1287427820624394
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,num__suppl_yday <= -0.22,0.12658904856792116
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,num__cough_2w <= -0.62,0.11186968142518935
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,num__wb4 > 0.43,0.10046127213243597
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,num__birth_wt <= 0.05,-0.09289065205737802
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,cat__division_3 <= 0.00,-0.09266781748853928
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,num__female <= -0.97,-0.07140251190064363
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,cat__division_1 <= 0.00,-0.06835315412818321
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,num__hh_size <= -0.66,-0.0623662989713409
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,-1.31 < num__wealth <= 0.12,-0.06177102663930459
-LightGBM,Moderate wasting (-3 <= observed WHZ2 < -2),-2.29,-0.993622380533482,cat__water_cat_2 <= 0.00,0.05989684667015076
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,num__age_m <= -0.79,0.2271054914085786
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,num__birth_size <= -0.08,0.1726161053446072
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,cat__water_cat_3 <= 0.00,0.13198443347167835
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,num__cough_2w <= -0.62,0.11980074969682554
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,num__diarrhoea_2w > -0.27,-0.10865550311053516
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,num__suppl_yday <= -0.22,0.10719555256896145
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,num__wb4 > 0.43,0.0975467753979998
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,num__birth_wt > 0.05,0.09336810324430128
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,cat__division_3 <= 0.00,-0.09088605294647271
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,cat__division_1 <= 0.00,-0.06602947791052054
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,cat__water_cat_2 <= 0.00,0.06318616737625583
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,num__female <= -0.97,-0.05779485697815821
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,num__anc_cat > -0.32,0.054749135441277484
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,num__hh_size <= -0.66,-0.05400228616895823
-LightGBM,Not wasted (observed WHZ2 >= -2),-0.69,-0.7769914921302442,-1.17 < num__birth_order <= 0.43,-0.05093596804999157
+Model,Observed WHZ2 group,Observed WHZ2,Predicted WHZ2,LIME rule,Contribution to predicted WHZ2
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,num__age_m <= -0.79,0.3185337805606108
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,cat__division_3 <= 0.00,-0.14763055373484033
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,num__birth_size <= -0.08,0.10290521578269181
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,num__birth_wt > 0.05,0.08744455125176992
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,-1.31 < num__wealth <= 0.12,-0.08039165118163365
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,num__anc_cat <= -0.32,-0.06050828988890794
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,num__edu_level <= -0.41,-0.051821839104908285
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,-0.62 < num__cough_2w <= 1.60,-0.03906824282706572
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,num__diarrhoea_2w > -0.27,-0.029282921659605853
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,num__n_under5 <= -0.55,-0.028764091794345126
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,cat__fuel_cat_0 <= 0.00,-0.023442419019645264
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,num__suppl_yday <= -0.22,0.022844462889262215
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,cat__division_1 <= 0.00,-0.022539417421448892
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,cat__division_7 <= 0.00,0.02033968783854085
+Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,num__bd9 <= -0.03,0.01892193062595858
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,cat__division_3 > 0.00,0.1422300453448625
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,num__birth_size <= -0.08,0.12743336285280132
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,-0.05 < num__age_m <= 0.63,-0.09667746525816506
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,num__birth_wt <= 0.05,-0.09274020105678489
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,-1.31 < num__wealth <= 0.12,-0.08433704599085115
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,num__edu_level <= -0.41,-0.0532031561825348
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,cat__water_cat_3 <= 0.00,0.04619202337366704
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,num__diarrhoea_2w <= -0.27,0.04247247104701511
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,num__anc_cat <= -0.32,-0.03887927678778953
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,num__suppl_yday <= -0.22,0.029431809735269102
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,num__n_under5 <= -0.55,-0.028961012434608215
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,0.06 < num__handwash_place <= 0.49,0.028410363002080146
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,num__female <= -0.97,-0.02634340668265402
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,num__dds <= -0.12,-0.025958926137007107
+Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,cat__water_cat_2 <= 0.00,0.02328524463113664
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,cat__division_3 <= 0.00,-0.1510000924057568
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,num__birth_size <= -0.08,0.11315421507442085
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,num__birth_wt <= 0.05,-0.08937435776483817
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,-1.31 < num__wealth <= 0.12,-0.07168530014500869
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,cat__fuel_cat_3 <= 0.00,0.05313023972174004
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,num__edu_level <= -0.41,-0.04509431589377499
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,num__anc_cat <= -0.32,-0.04449508986842573
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,-0.62 < num__cough_2w <= 1.60,-0.030868943299502467
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,num__bd9 <= -0.03,0.028357167817827152
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,num__dds <= -0.12,-0.02315424474245398
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,num__fg_flesh <= -0.40,-0.020873393986855927
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,cat__division_5 <= 0.00,0.018389491857966726
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,num__handwash_place <= 0.06,-0.018123184068080403
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,cat__division_6 <= 0.00,-0.016587197363134444
+Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,num__n_under5 <= -0.55,-0.015131032889053398
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,num__age_m <= -0.79,0.25345634406783446
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,num__birth_size <= -0.08,0.174889647980835
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,cat__division_3 <= 0.00,-0.11127524302826068
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,num__birth_wt > 0.05,0.10212776539511992
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,num__diarrhoea_2w > -0.27,-0.08536781595535295
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,num__anc_cat <= -0.32,-0.08455761660606749
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,-0.62 < num__cough_2w <= 1.60,-0.08059519013186561
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,num__suppl_yday <= -0.22,0.07854467619895804
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,cat__water_cat_3 <= 0.00,0.06897605575535225
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,num__edu_level <= -0.41,-0.05889710328985101
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,-1.31 < num__wealth <= 0.12,-0.04693289747962876
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,num__dds <= -0.12,-0.03675663446605503
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,cat__division_7 <= 0.00,0.03525566653856676
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,cat__fuel_cat_0 <= 0.00,-0.026836040390519133
+LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,num__handwash_place <= 0.06,-0.024016011268094335
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,num__birth_size <= -0.08,0.1987393488289543
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,num__birth_wt <= 0.05,-0.10692988127905254
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,cat__division_3 > 0.00,0.10674108069714523
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,cat__water_cat_3 <= 0.00,0.09454521120152933
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,num__diarrhoea_2w <= -0.27,0.09274547271550987
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,-0.05 < num__age_m <= 0.63,-0.09196982446788515
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,num__suppl_yday <= -0.22,0.06963809364903503
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,-0.62 < num__cough_2w <= 1.60,-0.059304294132076926
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,num__anc_cat <= -0.32,-0.0567557657070394
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,num__edu_level <= -0.41,-0.05387213510905708
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,0.06 < num__handwash_place <= 0.49,0.05051798298995155
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,num__dds <= -0.12,-0.04910137618005183
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,-1.31 < num__wealth <= 0.12,-0.04637862036841716
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,cat__division_7 <= 0.00,0.039251703684493225
+LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,cat__water_cat_2 <= 0.00,0.034998973012732394
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,num__birth_size <= -0.08,0.18828321998117928
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,cat__division_3 <= 0.00,-0.11418877465923875
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,num__birth_wt <= 0.05,-0.10480942865714421
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,cat__water_cat_3 <= 0.00,0.08162174218280359
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,-0.62 < num__cough_2w <= 1.60,-0.08047054407787078
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,num__anc_cat <= -0.32,-0.06845770370626188
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,num__diarrhoea_2w <= -0.27,0.06308101397898423
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,num__suppl_yday <= -0.22,0.06127771288582867
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,num__edu_level <= -0.41,-0.055240932871054166
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,cat__fuel_cat_3 <= 0.00,0.05483308878636273
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,num__dds <= -0.12,-0.050417932271735015
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,num__handwash_place <= 0.06,-0.04310084133168313
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,-1.31 < num__wealth <= 0.12,-0.038512453146499995
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,num__bd9 <= -0.03,0.03195055137948404
+LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,cat__fuel_cat_0 <= 0.00,-0.026080728910877145
