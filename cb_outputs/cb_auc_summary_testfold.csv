@@ -1,0 +1,4 @@
+Group,Test folds,ROC-AUC mean (SD),ROC-AUC min-max,PR-AUC mean (SD),No-skill PR-AUC
+All children,15,0.612 (0.023),0.560 to 0.646,0.050 (0.007),0.025
+Under 2 years,15,0.630 (0.038),0.549 to 0.695,0.067 (0.012),0.033
+Age 2 to 4 years,15,0.545 (0.033),0.494 to 0.607,0.040 (0.019),0.020

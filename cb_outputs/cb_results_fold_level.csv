@@ -1,4 +1,9 @@
-Group,ROC-AUC,PR-AUC,PR-AUC / prevalence,Brier score,Capture in top 10% risk,Lift in top 10%,Calibration intercept,Calibration slope
-Age 2 to 4 years,0.548 (0.039),0.036 (0.012),1.811 (0.590),0.019 (0.002),0.148 (0.057),1.481 (0.572),1.433 (4.383),1.385 (1.148)
-All children,0.613 (0.029),0.047 (0.008),1.854 (0.306),0.024 (0.001),0.211 (0.033),2.111 (0.329),0.720 (1.229),1.201 (0.339)
-Under 2 years,0.623 (0.041),0.060 (0.013),1.828 (0.425),0.032 (0.003),0.218 (0.053),2.177 (0.533),1.093 (1.632),1.323 (0.483)
+,mean (SD) over 15 test folds
+ROC-AUC,0.612 (0.023)
+PR-AUC,0.050 (0.007)
+PR-AUC / prevalence,2.002 (0.285)
+Brier score,0.024 (0.001)
+Capture in top 10% risk,0.220 (0.036)
+Lift in top 10%,2.196 (0.356)
+Calibration intercept,0.319 (0.771)
+Calibration slope,1.090 (0.221)
