@@ -1,0 +1,833 @@
+{smcl}
+{txt}{sf}{ul off}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\User\Downloads\ridge_logit_final.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res} 9 Dec 2026, 16:22:06
+{txt}
+{com}. use "C:\Users\User\Downloads\MICS-child-ISRC-revised.dta", clear
+{txt}
+{com}. 
+. local K 5
+{txt}
+{com}. local seed 20261204
+{txt}
+{com}. local ridgealpha 0
+{txt}
+{com}. local fitw ""
+{txt}
+{com}. local evalw "one"
+{txt}
+{com}. local bpars 0
+{txt}
+{com}. 
+. capture program drop clsmetrics
+{txt}
+{com}. program define clsmetrics, rclass
+{txt}  1{com}.     syntax varname [if], pred(varname) w(varname)
+{txt}  2{com}.     marksample touse
+{txt}  3{com}.     markout `touse' `pred' `w'
+{txt}  4{com}.     local y `varlist'
+{txt}  5{com}.     local tp = 0
+{txt}  6{com}.     local fp = 0
+{txt}  7{com}.     local fn = 0
+{txt}  8{com}.     local tn = 0
+{txt}  9{com}.     quietly summarize `w' if `touse' & `y' == 1 & `pred' == 1, meanonly
+{txt} 10{com}.     if r(N) > 0 local tp = r(sum)
+{txt} 11{com}.     quietly summarize `w' if `touse' & `y' == 0 & `pred' == 1, meanonly
+{txt} 12{com}.     if r(N) > 0 local fp = r(sum)
+{txt} 13{com}.     quietly summarize `w' if `touse' & `y' == 1 & `pred' == 0, meanonly
+{txt} 14{com}.     if r(N) > 0 local fn = r(sum)
+{txt} 15{com}.     quietly summarize `w' if `touse' & `y' == 0 & `pred' == 0, meanonly
+{txt} 16{com}.     if r(N) > 0 local tn = r(sum)
+{txt} 17{com}.     local acc = (`tp' + `tn') / (`tp' + `tn' + `fp' + `fn')
+{txt} 18{com}.     local prec = .
+{txt} 19{com}.     local sens = .
+{txt} 20{com}.     local spec = .
+{txt} 21{com}.     local f1 = 0
+{txt} 22{com}.     if `tp' + `fp' > 0 local prec = `tp' / (`tp' + `fp')
+{txt} 23{com}.     if `tp' + `fn' > 0 local sens = `tp' / (`tp' + `fn')
+{txt} 24{com}.     if `tn' + `fp' > 0 local spec = `tn' / (`tn' + `fp')
+{txt} 25{com}.     if 2 * `tp' + `fp' + `fn' > 0 local f1 = 2 * `tp' / (2 * `tp' + `fp' + `fn')
+{txt} 26{com}.     return scalar tp = `tp'
+{txt} 27{com}.     return scalar fp = `fp'
+{txt} 28{com}.     return scalar fn = `fn'
+{txt} 29{com}.     return scalar tn = `tn'
+{txt} 30{com}.     return scalar acc = `acc'
+{txt} 31{com}.     return scalar precision = `prec'
+{txt} 32{com}.     return scalar sensitivity = `sens'
+{txt} 33{com}.     return scalar specificity = `spec'
+{txt} 34{com}.     return scalar f1 = `f1'
+{txt} 35{com}. end
+{txt}
+{com}. 
+. capture program drop thrmetrics
+{txt}
+{com}. program define thrmetrics, rclass
+{txt}  1{com}.     syntax varname [if], p(varname) w(varname) t(real)
+{txt}  2{com}.     marksample touse
+{txt}  3{com}.     markout `touse' `p' `w'
+{txt}  4{com}.     tempvar pr
+{txt}  5{com}.     quietly gen byte `pr' = (`p' >= `t') if `touse'
+{txt}  6{com}.     quietly clsmetrics `varlist' if `touse', pred(`pr') w(`w')
+{txt}  7{com}.     return add
+{txt}  8{com}. end
+{txt}
+{com}. 
+. capture program drop rocpr
+{txt}
+{com}. program define rocpr, rclass
+{txt}  1{com}.     syntax varname [if], p(varname) w(varname)
+{txt}  2{com}.     marksample touse
+{txt}  3{com}.     markout `touse' `p' `w'
+{txt}  4{com}.     local y `varlist'
+{txt}  5{com}.     tempvar wpos wneg score cn ai ctp cfp rec prec drec api
+{txt}  6{com}.     preserve
+{txt}  7{com}.     quietly keep if `touse'
+{txt}  8{com}.     quietly gen double `wpos' = `w' * (`y' == 1)
+{txt}  9{com}.     quietly gen double `wneg' = `w' * (`y' == 0)
+{txt} 10{com}.     quietly gen double `score' = `p'
+{txt} 11{com}.     quietly collapse (sum) `wpos' `wneg', by(`score')
+{txt} 12{com}.     quietly summarize `wpos'
+{txt} 13{com}.     local wp = r(sum)
+{txt} 14{com}.     quietly summarize `wneg'
+{txt} 15{com}.     local wn = r(sum)
+{txt} 16{com}.     sort `score'
+{txt} 17{com}.     quietly gen double `cn' = sum(`wneg')
+{txt} 18{com}.     quietly gen double `ai' = `wpos' * (`cn' - 0.5 * `wneg')
+{txt} 19{com}.     quietly summarize `ai'
+{txt} 20{com}.     local auc = r(sum) / (`wp' * `wn')
+{txt} 21{com}.     gsort -`score'
+{txt} 22{com}.     quietly gen double `ctp' = sum(`wpos')
+{txt} 23{com}.     quietly gen double `cfp' = sum(`wneg')
+{txt} 24{com}.     quietly gen double `rec' = `ctp' / `wp'
+{txt} 25{com}.     quietly gen double `prec' = `ctp' / (`ctp' + `cfp')
+{txt} 26{com}.     quietly gen double `drec' = `rec' - cond(_n == 1, 0, `rec'[_n - 1])
+{txt} 27{com}.     quietly gen double `api' = `drec' * `prec'
+{txt} 28{com}.     quietly summarize `api'
+{txt} 29{com}.     local ap = r(sum)
+{txt} 30{com}.     return scalar auc = `auc'
+{txt} 31{com}.     return scalar ap = `ap'
+{txt} 32{com}.     restore
+{txt} 33{com}. end
+{txt}
+{com}. 
+. capture program drop makefolds
+{txt}
+{com}. program define makefolds
+{txt}  1{com}.     syntax varname, k(integer)
+{txt}  2{com}.     local touse `varlist'
+{txt}  3{com}.     capture drop fold
+{txt}  4{com}.     quietly gen byte fold = .
+{txt}  5{com}.     tempvar clev ru key first rk f1
+{txt}  6{com}.     quietly bysort hh1: egen double `clev' = total(severe_wasting * `touse')
+{txt}  7{com}.     quietly gen double `ru' = runiform()
+{txt}  8{com}.     quietly gen double `key' = `clev' + 0.5 * `ru'
+{txt}  9{com}.     quietly egen byte `first' = tag(hh1) if `touse' == 1
+{txt} 10{com}.     quietly egen double `rk' = rank(`key') if `first' == 1, unique
+{txt} 11{com}.     quietly gen byte `f1' = mod(`rk', `k') + 1 if `first' == 1
+{txt} 12{com}.     quietly bysort hh1 (`f1'): replace fold = `f1'[1] if `touse' == 1
+{txt} 13{com}. end
+{txt}
+{com}. 
+. capture program drop plotcurves
+{txt}
+{com}. program define plotcurves
+{txt}  1{com}.     syntax varname [if], p(varname) w(varname) tag(string) mname(string) auc(real) ap(real)
+{txt}  2{com}.     marksample touse
+{txt}  3{com}.     markout `touse' `p' `w'
+{txt}  4{com}.     local y `varlist'
+{txt}  5{com}.     preserve
+{txt}  6{com}.     quietly keep if `touse'
+{txt}  7{com}.     quietly gen double c_wpos = `w' * (`y' == 1)
+{txt}  8{com}.     quietly gen double c_wneg = `w' * (`y' == 0)
+{txt}  9{com}.     quietly summarize c_wpos
+{txt} 10{com}.     local wp = r(sum)
+{txt} 11{com}.     quietly summarize c_wneg
+{txt} 12{com}.     local wn = r(sum)
+{txt} 13{com}.     local prev = `wp' / (`wp' + `wn')
+{txt} 14{com}.     gsort -`p'
+{txt} 15{com}.     quietly gen double c_ctp = sum(c_wpos)
+{txt} 16{com}.     quietly gen double c_cfp = sum(c_wneg)
+{txt} 17{com}.     quietly gen double c_tpr = c_ctp / `wp'
+{txt} 18{com}.     quietly gen double c_fpr = c_cfp / `wn'
+{txt} 19{com}.     quietly gen double c_prec = c_ctp / (c_ctp + c_cfp)
+{txt} 20{com}.     quietly gen double c_frac = (c_ctp + c_cfp) / (`wp' + `wn')
+{txt} 21{com}.     twoway (line c_tpr c_fpr, lwidth(medthick) lcolor(navy)) (function y = x, range(0 1) lpattern(dash) lcolor(gs8)), xtitle("1 - Specificity") ytitle("Sensitivity") title("ROC curve") subtitle("`mname': out-of-fold AUC = `=string(`auc',"%5.3f")'") legend(off) aspectratio(1) name(roc_`tag', replace)
+{txt} 22{com}.     graph export "fig_`tag'_roc.png", replace width(1400)
+{txt} 23{com}.     twoway (line c_prec c_tpr, lwidth(medthick) lcolor(maroon)), yline(`prev', lpattern(dash) lcolor(gs8)) xtitle("Recall") ytitle("Precision") title("Precision-recall curve") subtitle("`mname': PR-AUC = `=string(`ap',"%5.3f")', no-skill = `=string(`prev',"%5.3f")'") legend(off) name(pr_`tag', replace)
+{txt} 24{com}.     graph export "fig_`tag'_pr.png", replace width(1400)
+{txt} 25{com}.     twoway (line c_tpr c_frac, lwidth(medthick) lcolor(forest_green)) (function y = x, range(0 1) lpattern(dash) lcolor(gs8)), xtitle("Share of children screened (highest predicted risk first)") ytitle("Share of severe cases captured") title("Cumulative gain") subtitle("`mname'") legend(off) name(gain_`tag', replace)
+{txt} 26{com}.     graph export "fig_`tag'_gain.png", replace width(1400)
+{txt} 27{com}.     twoway (histogram `p' if `y' == 0, bin(30) color(navy%40) lcolor(navy%0)) (histogram `p' if `y' == 1, bin(30) color(maroon%40) lcolor(maroon%0)), legend(order(1 "Not severe" 2 "Severe")) xtitle("Out-of-fold predicted probability") ytitle("Density") title("Predicted risk by outcome") subtitle("`mname'") name(hist_`tag', replace)
+{txt} 28{com}.     graph export "fig_`tag'_hist.png", replace width(1400)
+{txt} 29{com}.     quietly xtile c_bin = `p', nq(10)
+{txt} 30{com}.     quietly collapse (mean) c_pm = `p' c_ym = `y' [aweight = `w'], by(c_bin)
+{txt} 31{com}.     quietly summarize c_pm
+{txt} 32{com}.     local m1 = r(max)
+{txt} 33{com}.     quietly summarize c_ym
+{txt} 34{com}.     local mx = max(`m1', r(max)) * 1.05
+{txt} 35{com}.     twoway (scatter c_ym c_pm, mcolor(navy) msize(medlarge)) (line c_ym c_pm, lcolor(navy)) (function y = x, range(0 `mx') lpattern(dash) lcolor(gs8)), xtitle("Mean predicted risk (decile)") ytitle("Observed proportion severe") title("Calibration by risk decile") subtitle("`mname'") legend(off) name(cal_`tag', replace)
+{txt} 36{com}.     graph export "fig_`tag'_calibration.png", replace width(1400)
+{txt} 37{com}.     restore
+{txt} 38{com}. end
+{txt}
+{com}. 
+. capture drop age_lt6
+{txt}
+{com}. capture drop anc_u
+{txt}
+{com}. capture drop one
+{txt}
+{com}. gen byte age_lt6 = (age_m < 6)
+{txt}
+{com}. gen anc_u = anc_cat
+{txt}(13,513 missing values generated)
+
+{com}. replace anc_u = 3 if young == 1 & missing(anc_cat)
+{txt}(90 real changes made)
+
+{com}. gen byte one = 1
+{txt}
+{com}. 
+. local vA "age_m age_lt6 female birth_size anc_u early_bf facility_delivery fg_flesh dds diarrhoea_2w cough_2w wealth urban edu_level"
+{txt}
+{com}. local xA "c.age_m i.age_lt6 i.female ib3.birth_size ib1.anc_u i.early_bf i.facility_delivery i.fg_flesh c.dds i.diarrhoea_2w i.cough_2w c.wealth i.urban c.edu_level"
+{txt}
+{com}. local vB "age_m female diarrhoea_2w cough_2w toilet_cat wealth urban edu_level division"
+{txt}
+{com}. local xB "c.age_m i.female i.diarrhoea_2w i.cough_2w ib0.toilet_cat c.wealth i.urban c.edu_level ib3.division"
+{txt}
+{com}. if `bpars' == 1 {c -(}
+.     local vB "age_m female diarrhoea_2w cough_2w"
+.     local xB "c.age_m i.female i.diarrhoea_2w i.cough_2w"
+. {c )-}
+{txt}
+{com}. local nameA "Model A: children under 2 years"
+{txt}
+{com}. local nameB "Model B: children aged 2 to 4 years"
+{txt}
+{com}. 
+. tempname pf pp
+{txt}
+{com}. tempfile cvres poolres
+{txt}
+{com}. postfile `pf' str10 model fold thr auc ap acc prec sens spec f1 using `cvres', replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\User\AppData\Local\Temp\ST_20d0_000001.tmp{rm}
+not found)
+{p_end}
+
+{com}. postfile `pp' str10 model auc ap acc prec sens spec f1 using `poolres', replace
+{txt}{p 0 4 2}
+(file {bf}
+C:\Users\User\AppData\Local\Temp\ST_20d0_000002.tmp{rm}
+not found)
+{p_end}
+
+{com}. 
+. foreach m in A B {c -(}
+{txt}  2{com}.     display _newline as text "{c -(}hline 100{c )-}"
+{txt}  3{com}.     display as result "`name`m''"
+{txt}  4{com}.     display as text "{c -(}hline 100{c )-}"
+{txt}  5{com}.     local yv = cond("`m'" == "A", 1, 0)
+{txt}  6{com}.     capture drop touse
+{txt}  7{com}.     gen byte touse = (young == `yv')
+{txt}  8{com}.     foreach v of local v`m' {c -(}
+{txt}  9{com}.         replace touse = 0 if missing(`v')
+{txt} 10{com}.     {c )-}
+{txt} 11{com}.     replace touse = 0 if missing(severe_wasting) | missing(chweight) | missing(hh1)
+{txt} 12{com}.     quietly count if touse == 1
+{txt} 13{com}.     local nm = r(N)
+{txt} 14{com}.     quietly count if touse == 1 & severe_wasting == 1
+{txt} 15{com}.     display as text "Complete cases = " as result `nm' as text "   Severe cases = " as result r(N)
+{txt} 16{com}.     makefolds touse, k(`K')
+{txt} 17{com}.     capture drop phat
+{txt} 18{com}.     capture drop thrused
+{txt} 19{com}.     gen double phat = .
+{txt} 20{com}.     gen double thrused = .
+{txt} 21{com}.     forvalues f = 1/`K' {c -(}
+{txt} 22{com}.         quietly elasticnet logit severe_wasting `x`m'' `fitw' if touse == 1 & fold != `f', alpha(`ridgealpha') selection(cv, folds(5)) rseed(`seed')
+{txt} 23{com}.         capture drop ptmp
+{txt} 24{com}.         quietly predict double ptmp, pr penalized
+{txt} 25{com}.         quietly _pctile ptmp if touse == 1 & fold != `f' [aweight = `evalw'], percentiles(5(2.5)95)
+{txt} 26{com}.         forvalues j = 1/37 {c -(}
+{txt} 27{com}.             local q`j' = r(r`j')
+{txt} 28{com}.         {c )-}
+{txt} 29{com}.         local bestf = -1
+{txt} 30{com}.         local bestt = .
+{txt} 31{com}.         forvalues j = 1/37 {c -(}
+{txt} 32{com}.             quietly thrmetrics severe_wasting if touse == 1 & fold != `f', p(ptmp) w(`evalw') t(`q`j'')
+{txt} 33{com}.             if r(f1) > `bestf' {c -(}
+{txt} 34{com}.                 local bestf = r(f1)
+{txt} 35{com}.                 local bestt = `q`j''
+{txt} 36{com}.             {c )-}
+{txt} 37{com}.         {c )-}
+{txt} 38{com}.         quietly replace phat = ptmp if touse == 1 & fold == `f'
+{txt} 39{com}.         quietly replace thrused = `bestt' if touse == 1 & fold == `f'
+{txt} 40{com}.         quietly rocpr severe_wasting if touse == 1 & fold == `f', p(ptmp) w(`evalw')
+{txt} 41{com}.         local auc = r(auc)
+{txt} 42{com}.         local ap = r(ap)
+{txt} 43{com}.         quietly thrmetrics severe_wasting if touse == 1 & fold == `f', p(ptmp) w(`evalw') t(`bestt')
+{txt} 44{com}.         post `pf' ("`m'") (`f') (`bestt') (`auc') (`ap') (r(acc)) (r(precision)) (r(sensitivity)) (r(specificity)) (r(f1))
+{txt} 45{com}.         drop ptmp
+{txt} 46{com}.     {c )-}
+{txt} 47{com}.     quietly rocpr severe_wasting if touse == 1, p(phat) w(`evalw')
+{txt} 48{com}.     local pauc = r(auc)
+{txt} 49{com}.     local pap = r(ap)
+{txt} 50{com}.     gen byte predpos = (phat >= thrused) if touse == 1
+{txt} 51{com}.     quietly clsmetrics severe_wasting if touse == 1, pred(predpos) w(`evalw')
+{txt} 52{com}.     local pacc = r(acc)
+{txt} 53{com}.     local pprec = r(precision)
+{txt} 54{com}.     local psens = r(sensitivity)
+{txt} 55{com}.     local pspec = r(specificity)
+{txt} 56{com}.     local pf1 = r(f1)
+{txt} 57{com}.     post `pp' ("`m'") (`pauc') (`pap') (`pacc') (`pprec') (`psens') (`pspec') (`pf1')
+{txt} 58{com}.     display _newline as text "Pooled out-of-fold confusion matrix (row % = sensitivity and specificity)"
+{txt} 59{com}.     tabulate severe_wasting predpos [iweight = `evalw'] if touse == 1, row
+{txt} 60{com}.     display _newline as text "Pooled out-of-fold: AUC = " as result %6.4f `pauc' as text "  PR-AUC = " as result %6.4f `pap' as text "  Accuracy = " as result %6.4f `pacc' as text "  Precision = " as result %6.4f `pprec' as text "  Sensitivity = " as result %6.4f `psens' as text "  Specificity = " as result %6.4f `pspec' as text "  F1 = " as result %6.4f `pf1'
+{txt} 61{com}.     plotcurves severe_wasting if touse == 1, p(phat) w(`evalw') tag(`m') mname("`name`m''") auc(`pauc') ap(`pap')
+{txt} 62{com}.     graph combine roc_`m' pr_`m' gain_`m' cal_`m', cols(2) title("`name`m'': out-of-fold performance") name(comb_`m', replace)
+{txt} 63{com}.     graph export "fig_`m'_combined.png", replace width(2000)
+{txt} 64{com}.     display as text `"Figure: {c -(}browse "fig_`m'_combined.png"{c )-}"'
+{txt} 65{com}.     display _newline as text "Final ridge logistic model on all complete cases of `name`m''"
+{txt} 66{com}.     quietly elasticnet logit severe_wasting `x`m'' `fitw' if touse == 1, alpha(`ridgealpha') selection(cv, folds(10)) rseed(`seed')
+{txt} 67{com}.     lassoinfo
+{txt} 68{com}.     capture noisily lassocoef, display(coef, penalized)
+{txt} 69{com}.     capture noisily cvplot, name(cvp_`m', replace)
+{txt} 70{com}.     capture graph export "fig_`m'_cvplot.png", replace width(1400)
+{txt} 71{com}.     drop predpos touse fold phat thrused
+{txt} 72{com}. {c )-}
+
+{txt}{hline 100}
+{res}Model A: children under 2 years
+{txt}{hline 100}
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(300 real changes made)
+(0 real changes made)
+(102 real changes made)
+(20 real changes made)
+(14 real changes made)
+(56 real changes made)
+(2 real changes made)
+(4 real changes made)
+(0 real changes made)
+(0 real changes made)
+(3 real changes made)
+(0 real changes made)
+Complete cases = {res}8387{txt}   Severe cases = {res}280
+{txt}(22,311 missing values generated)
+(22,311 missing values generated)
+(13,924 missing values generated)
+
+Pooled out-of-fold confusion matrix (row % = sensitivity and specificity)
+
+{c TLC}{hline 16}{c TRC}
+{c |} Key{col 18}{c |}
+{c LT}{hline 16}{c RT}
+{c |}{space 3}{it:frequency}{col 18}{c |}
+{c |}{space 1}{it:row percentage}{col 18}{c |}
+{c BLC}{hline 16}{c BRC}
+
+    Severe {c |}
+   wasting {c |}
+(WHO WHZ < {c |}        predpos
+       -3) {c |}         0          1 {c |}     Total
+{hline 11}{c +}{hline 22}{c +}{hline 10}
+        No {c |}{res}     6,738      1,369 {txt}{c |}{res}     8,107 
+           {txt}{c |}{res}     83.11      16.89 {txt}{c |}{res}    100.00 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+       Yes {c |}{res}       203         77 {txt}{c |}{res}       280 
+           {txt}{c |}{res}     72.50      27.50 {txt}{c |}{res}    100.00 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+     Total {c |}{res}     6,941      1,446 {txt}{c |}{res}     8,387 
+           {txt}{c |}{res}     82.76      17.24 {txt}{c |}{res}    100.00 
+
+{txt}Pooled out-of-fold: AUC = {res}0.6142{txt}  PR-AUC = {res}0.0483{txt}  Accuracy = {res}0.8126{txt}  Precision = {res}0.0533{txt}  Sensitivity = {res}0.2750{txt}  Specificity = {res}0.8311{txt}  F1 = {res}0.0892
+{txt}{p 0 4 2}
+(file {bf}
+fig_A_roc.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_A_roc.png{rm}
+saved as
+PNG
+format
+{p_end}
+{res}{txt}{p 0 4 2}
+(file {bf}
+fig_A_pr.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_A_pr.png{rm}
+saved as
+PNG
+format
+{p_end}
+{res}{txt}{p 0 4 2}
+(file {bf}
+fig_A_gain.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_A_gain.png{rm}
+saved as
+PNG
+format
+{p_end}
+{res}{txt}{p 0 4 2}
+(file {bf}
+fig_A_hist.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_A_hist.png{rm}
+saved as
+PNG
+format
+{p_end}
+{res}{txt}{p 0 4 2}
+(file {bf}
+fig_A_calibration.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_A_calibration.png{rm}
+saved as
+PNG
+format
+{p_end}
+{res}{txt}{p 0 4 2}
+(file {bf}
+fig_A_combined.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_A_combined.png{rm}
+saved as
+PNG
+format
+{p_end}
+Figure: {browse "fig_A_combined.png"}
+
+Final ridge logistic model on all complete cases of Model A: children under 2 years
+{res}
+{txt}{col 9}Estimate{col 17}:{space 1}{res}active
+{txt}{col 10}Command{col 17}:{space 1}{res}elasticnet
+{txt}{hline 16}{c TT}{hline 9}{hline 11}{hline 11}{hline 10}{hline 10}{hline 11}
+{col 17}{c |}{col 69}     No. of
+{col 1}      Dependent{col 17}{c |}{col 27}  Selection{col 38}  Selection{col 69}   selected
+{col 1}       variable{col 17}{c |}    Model{col 27}     method{col 38}  criterion{col 49}     alpha{col 59}    lambda{col 69}  variables
+{hline 16}{c +}{hline 9}{hline 11}{hline 11}{hline 10}{hline 10}{hline 11}
+{col 1} severe_wasting{col 17}{c |}    logit{col 27}         cv{col 38}    CV min.{col 49}{res}{space 5}0.000{col 59}{space 1} .0363479{col 69}{space 4}     27
+{txt}{hline 16}{c BT}{hline 9}{hline 11}{hline 11}{hline 10}{hline 10}{hline 11}
+{res}
+{txt}{hline 18}{c TT}{hline 10}
+{col 19}{c |}    active
+{hline 18}{c +}{hline 10}
+{space 12}age_m {c |}{col 19}{res}{space 1}-.0063218
+{txt}{space 17} {c |}
+{space 10}age_lt6 {c |}
+{space 15}0  {c |}{col 19}{res}{space 1} -.140381
+{txt}{space 15}1  {c |}{col 19}{res}{space 1}  .140381
+{txt}{space 17} {c |}
+{space 11}female {c |}
+{space 15}0  {c |}{col 19}{res}{space 1} .0695649
+{txt}{space 15}1  {c |}{col 19}{res}{space 1}-.0695649
+{txt}{space 17} {c |}
+{space 7}birth_size {c |}
+{space 15}1  {c |}{col 19}{res}{space 1} .0308177
+{txt}{space 15}2  {c |}{col 19}{res}{space 1} .0202619
+{txt}{space 15}4  {c |}{col 19}{res}{space 1} .2517216
+{txt}{space 15}5  {c |}{col 19}{res}{space 1}  .338784
+{txt}{space 17} {c |}
+{space 12}anc_u {c |}
+{space 15}0  {c |}{col 19}{res}{space 1} .0859572
+{txt}{space 15}2  {c |}{col 19}{res}{space 1}-.1192618
+{txt}{space 15}3  {c |}{col 19}{res}{space 1} .4533163
+{txt}{space 17} {c |}
+{space 9}early_bf {c |}
+{space 15}0  {c |}{col 19}{res}{space 1} .0905654
+{txt}{space 15}1  {c |}{col 19}{res}{space 1}-.0905654
+{txt}{space 17} {c |}
+facility_delivery {c |}
+{space 15}0  {c |}{col 19}{res}{space 1} .0763916
+{txt}{space 15}1  {c |}{col 19}{res}{space 1}-.0763916
+{txt}{space 17} {c |}
+{space 9}fg_flesh {c |}
+{space 15}0  {c |}{col 19}{res}{space 1} .1211393
+{txt}{space 15}1  {c |}{col 19}{res}{space 1}-.1211393
+{txt}{space 17} {c |}
+{space 14}dds {c |}{col 19}{res}{space 1}-.0159426
+{txt}{space 17} {c |}
+{space 5}diarrhoea_2w {c |}
+{space 15}0  {c |}{col 19}{res}{space 1}-.0977783
+{txt}{space 15}1  {c |}{col 19}{res}{space 1} .0977783
+{txt}{space 17} {c |}
+{space 9}cough_2w {c |}
+{space 15}0  {c |}{col 19}{res}{space 1}-.0059584
+{txt}{space 15}1  {c |}{col 19}{res}{space 1} .0059584
+{txt}{space 17} {c |}
+{space 11}wealth {c |}{col 19}{res}{space 1} -.044043
+{txt}{space 17} {c |}
+{space 12}urban {c |}
+{space 15}0  {c |}{col 19}{res}{space 1} .0173612
+{txt}{space 15}1  {c |}{col 19}{res}{space 1}-.0173612
+{txt}{space 17} {c |}
+{space 8}edu_level {c |}{col 19}{res}{space 1}-.0175973
+{txt}{space 12}_cons {c |}{col 19}{res}{space 1}-2.995561
+{txt}{hline 18}{c BT}{hline 10}
+Legend:
+  b - base level
+  e - empty cell
+  o - omitted
+{res}
+{txt}{hline 100}
+{res}Model B: children aged 2 to 4 years
+{txt}{hline 100}
+(0 real changes made)
+(0 real changes made)
+(7 real changes made)
+(3 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(228 real changes made)
+(0 real changes made)
+(0 real changes made)
+Complete cases = {res}13185{txt}   Severe cases = {res}249
+{txt}(22,311 missing values generated)
+(22,311 missing values generated)
+(9,126 missing values generated)
+
+Pooled out-of-fold confusion matrix (row % = sensitivity and specificity)
+
+{c TLC}{hline 16}{c TRC}
+{c |} Key{col 18}{c |}
+{c LT}{hline 16}{c RT}
+{c |}{space 3}{it:frequency}{col 18}{c |}
+{c |}{space 1}{it:row percentage}{col 18}{c |}
+{c BLC}{hline 16}{c BRC}
+
+    Severe {c |}
+   wasting {c |}
+(WHO WHZ < {c |}        predpos
+       -3) {c |}         0          1 {c |}     Total
+{hline 11}{c +}{hline 22}{c +}{hline 10}
+        No {c |}{res}    11,710      1,226 {txt}{c |}{res}    12,936 
+           {txt}{c |}{res}     90.52       9.48 {txt}{c |}{res}    100.00 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+       Yes {c |}{res}       216         33 {txt}{c |}{res}       249 
+           {txt}{c |}{res}     86.75      13.25 {txt}{c |}{res}    100.00 
+{txt}{hline 11}{c +}{hline 22}{c +}{hline 10}
+     Total {c |}{res}    11,926      1,259 {txt}{c |}{res}    13,185 
+           {txt}{c |}{res}     90.45       9.55 {txt}{c |}{res}    100.00 
+
+{txt}Pooled out-of-fold: AUC = {res}0.5220{txt}  PR-AUC = {res}0.0211{txt}  Accuracy = {res}0.8906{txt}  Precision = {res}0.0262{txt}  Sensitivity = {res}0.1325{txt}  Specificity = {res}0.9052{txt}  F1 = {res}0.0438
+{txt}{p 0 4 2}
+(file {bf}
+fig_B_roc.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_B_roc.png{rm}
+saved as
+PNG
+format
+{p_end}
+{res}{txt}{p 0 4 2}
+(file {bf}
+fig_B_pr.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_B_pr.png{rm}
+saved as
+PNG
+format
+{p_end}
+{res}{txt}{p 0 4 2}
+(file {bf}
+fig_B_gain.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_B_gain.png{rm}
+saved as
+PNG
+format
+{p_end}
+{res}{txt}{p 0 4 2}
+(file {bf}
+fig_B_hist.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_B_hist.png{rm}
+saved as
+PNG
+format
+{p_end}
+{res}{txt}{p 0 4 2}
+(file {bf}
+fig_B_calibration.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_B_calibration.png{rm}
+saved as
+PNG
+format
+{p_end}
+{res}{txt}{p 0 4 2}
+(file {bf}
+fig_B_combined.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_B_combined.png{rm}
+saved as
+PNG
+format
+{p_end}
+Figure: {browse "fig_B_combined.png"}
+
+Final ridge logistic model on all complete cases of Model B: children aged 2 to 4 years
+{res}
+{txt}{col 9}Estimate{col 17}:{space 1}{res}active
+{txt}{col 10}Command{col 17}:{space 1}{res}elasticnet
+{txt}{hline 16}{c TT}{hline 9}{hline 11}{hline 11}{hline 10}{hline 10}{hline 11}
+{col 17}{c |}{col 69}     No. of
+{col 1}      Dependent{col 17}{c |}{col 27}  Selection{col 38}  Selection{col 69}   selected
+{col 1}       variable{col 17}{c |}    Model{col 27}     method{col 38}  criterion{col 49}     alpha{col 59}    lambda{col 69}  variables
+{hline 16}{c +}{hline 9}{hline 11}{hline 11}{hline 10}{hline 10}{hline 11}
+{col 1} severe_wasting{col 17}{c |}    logit{col 27}         cv{col 38}    CV min.{col 49}{res}{space 5}0.000{col 59}{space 1}  .064697{col 69}{space 4}     21
+{txt}{hline 16}{c BT}{hline 9}{hline 11}{hline 11}{hline 10}{hline 10}{hline 11}
+{res}
+{txt}{hline 13}{c TT}{hline 10}
+{col 14}{c |}    active
+{hline 13}{c +}{hline 10}
+{space 7}age_m {c |}{col 14}{res}{space 1}-.0013147
+{txt}{space 12} {c |}
+{space 6}female {c |}
+{space 10}0  {c |}{col 14}{res}{space 1} .0457442
+{txt}{space 10}1  {c |}{col 14}{res}{space 1}-.0457442
+{txt}{space 12} {c |}
+diarrhoea_2w {c |}
+{space 10}0  {c |}{col 14}{res}{space 1}-.0972199
+{txt}{space 10}1  {c |}{col 14}{res}{space 1} .0972199
+{txt}{space 12} {c |}
+{space 4}cough_2w {c |}
+{space 10}0  {c |}{col 14}{res}{space 1}-.0532399
+{txt}{space 10}1  {c |}{col 14}{res}{space 1} .0532399
+{txt}{space 12} {c |}
+{space 2}toilet_cat {c |}
+{space 10}1  {c |}{col 14}{res}{space 1}-.0130408
+{txt}{space 10}2  {c |}{col 14}{res}{space 1}-.0471876
+{txt}{space 10}3  {c |}{col 14}{res}{space 1} .3040957
+{txt}{space 12} {c |}
+{space 6}wealth {c |}{col 14}{res}{space 1}-.0076794
+{txt}{space 12} {c |}
+{space 7}urban {c |}
+{space 10}0  {c |}{col 14}{res}{space 1} .0326798
+{txt}{space 10}1  {c |}{col 14}{res}{space 1}-.0326798
+{txt}{space 12} {c |}
+{space 3}edu_level {c |}{col 14}{res}{space 1}-.0069302
+{txt}{space 12} {c |}
+{space 4}division {c |}
+{space 10}1  {c |}{col 14}{res}{space 1}-.0032687
+{txt}{space 10}2  {c |}{col 14}{res}{space 1} .0411495
+{txt}{space 10}4  {c |}{col 14}{res}{space 1}-.0495704
+{txt}{space 10}5  {c |}{col 14}{res}{space 1} .0506116
+{txt}{space 10}6  {c |}{col 14}{res}{space 1}-.0075127
+{txt}{space 10}7  {c |}{col 14}{res}{space 1} .0296623
+{txt}{space 10}8  {c |}{col 14}{res}{space 1} .0056259
+{txt}{space 12} {c |}
+{space 7}_cons {c |}{col 14}{res}{space 1}-3.767764
+{txt}{hline 13}{c BT}{hline 10}
+Legend:
+  b - base level
+  e - empty cell
+  o - omitted
+{res}{txt}
+{com}. postclose `pf'
+{txt}
+{com}. postclose `pp'
+{txt}
+{com}. 
+. preserve
+{txt}
+{com}. use `poolres', clear
+{txt}
+{com}. format auc ap acc prec sens spec f1 %6.4f
+{txt}
+{com}. display _newline as text "Pooled out-of-fold results"
+{res}
+{txt}Pooled out-of-fold results
+
+{com}. list, noobs sep(0)
+{txt}
+  {c TLC}{hline 7}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c TRC}
+  {c |} {res}model      auc       ap      acc     prec     sens     spec       f1 {txt}{c |}
+  {c LT}{hline 7}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c RT}
+  {c |} {res}    A   0.6142   0.0483   0.8126   0.0533   0.2750   0.8311   0.0892 {txt}{c |}
+  {c |} {res}    B   0.5220   0.0211   0.8906   0.0262   0.1325   0.9052   0.0438 {txt}{c |}
+  {c BLC}{hline 7}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c BRC}
+
+{com}. restore
+{txt}
+{com}. 
+. preserve
+{txt}
+{com}. use `cvres', clear
+{txt}
+{com}. save "cv_results_ridge_stata.dta", replace
+{txt}{p 0 4 2}
+file {bf}
+cv_results_ridge_stata.dta{rm}
+saved
+{p_end}
+
+{com}. format thr auc ap acc prec sens spec f1 %6.4f
+{txt}
+{com}. display _newline as text "Results by test fold"
+{res}
+{txt}Results by test fold
+
+{com}. list, sepby(model) noobs
+{txt}
+  {c TLC}{hline 7}{c -}{hline 6}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c TRC}
+  {c |} {res}model   fold      thr      auc       ap      acc     prec     sens     spec       f1 {txt}{c |}
+  {c LT}{hline 7}{c -}{hline 6}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c RT}
+  {c |} {res}    A      1   0.0436   0.6092   0.0687   0.8291   0.0480   0.2182   0.8502   0.0787 {txt}{c |}
+  {c |} {res}    A      2   0.0409   0.5976   0.0498   0.7739   0.0562   0.3571   0.7885   0.0971 {txt}{c |}
+  {c |} {res}    A      3   0.0532   0.5977   0.0485   0.8910   0.0486   0.1228   0.9174   0.0697 {txt}{c |}
+  {c |} {res}    A      4   0.0410   0.6253   0.0515   0.7982   0.0570   0.3158   0.8153   0.0965 {txt}{c |}
+  {c |} {res}    A      5   0.0401   0.6519   0.0565   0.7694   0.0526   0.3636   0.7829   0.0920 {txt}{c |}
+  {c LT}{hline 7}{c -}{hline 6}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c RT}
+  {c |} {res}    B      1   0.0202   0.5486   0.0269   0.9133   0.0215   0.0800   0.9295   0.0339 {txt}{c |}
+  {c |} {res}    B      2   0.0196   0.5536   0.0235   0.9366   0.0244   0.0600   0.9536   0.0347 {txt}{c |}
+  {c |} {res}    B      3   0.0201   0.5435   0.0269   0.9064   0.0372   0.1600   0.9207   0.0604 {txt}{c |}
+  {c |} {res}    B      4   0.0205   0.5048   0.0228   0.8091   0.0231   0.2200   0.8204   0.0417 {txt}{c |}
+  {c |} {res}    B      5   0.0221   0.4888   0.0198   0.8879   0.0271   0.1429   0.9021   0.0456 {txt}{c |}
+  {c BLC}{hline 7}{c -}{hline 6}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c -}{hline 8}{c BRC}
+
+{com}. display _newline as text "Mean, SD, min and max over test folds"
+{res}
+{txt}Mean, SD, min and max over test folds
+
+{com}. tabstat auc ap acc prec sens spec f1, by(model) statistics(mean sd min max) format(%6.4f)
+
+{txt}Summary statistics: Mean, SD, Min, Max
+Group variable: model 
+
+{ralign 10:model} {...}
+{c |}{...}
+       auc        ap       acc      prec      sens      spec        f1
+{hline 11}{c +}{hline 70}
+{ralign 10:A} {...}
+{c |}{...}
+    {res}0.6163    0.0550    0.8123    0.0525    0.2755    0.8309    0.0868
+{txt}{space 10} {...}
+{c |}{...}
+    {res}0.0229    0.0082    0.0500    0.0041    0.1033    0.0552    0.0121
+{txt}{space 10} {...}
+{c |}{...}
+    {res}0.5976    0.0485    0.7694    0.0480    0.1228    0.7829    0.0697
+{txt}{space 10} {...}
+{c |}{...}
+    {res}0.6519    0.0687    0.8910    0.0570    0.3636    0.9174    0.0971
+{txt}{hline 11}{c +}{hline 70}
+{ralign 10:B} {...}
+{c |}{...}
+    {res}0.5279    0.0240    0.8907    0.0267    0.1326    0.9053    0.0433
+{txt}{space 10} {...}
+{c |}{...}
+    {res}0.0292    0.0030    0.0488    0.0062    0.0643    0.0509    0.0107
+{txt}{space 10} {...}
+{c |}{...}
+    {res}0.4888    0.0198    0.8091    0.0215    0.0600    0.8204    0.0339
+{txt}{space 10} {...}
+{c |}{...}
+    {res}0.5536    0.0269    0.9366    0.0372    0.2200    0.9536    0.0604
+{txt}{hline 11}{c +}{hline 70}
+{ralign 10:Total} {...}
+{c |}{...}
+    {res}0.5721    0.0395    0.8515    0.0396    0.2040    0.8681    0.0650
+{txt}{space 10} {...}
+{c |}{...}
+    {res}0.0528    0.0174    0.0623    0.0145    0.1107    0.0636    0.0253
+{txt}{space 10} {...}
+{c |}{...}
+    {res}0.4888    0.0198    0.7694    0.0215    0.0600    0.7829    0.0339
+{txt}{space 10} {...}
+{c |}{...}
+    {res}0.6519    0.0687    0.9366    0.0570    0.3636    0.9536    0.0971
+{txt}{hline 11}{c BT}{hline 70}
+
+{com}. twoway (scatter auc fold if model == "A", mcolor(navy) msize(large)) (scatter auc fold if model == "B", mcolor(maroon) msize(large) msymbol(D)), yline(0.5, lpattern(dash) lcolor(gs8)) xlabel(1(1)`K') xtitle("Test fold") ytitle("ROC-AUC") title("ROC-AUC by test fold") legend(order(1 "Model A (under 2)" 2 "Model B (age 2 to 4)")) name(auc_by_fold, replace)
+{res}{txt}
+{com}. graph export "fig_auc_by_fold.png", replace width(1400)
+{txt}{p 0 4 2}
+(file {bf}
+fig_auc_by_fold.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_auc_by_fold.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. graph bar (mean) acc prec sens spec f1, over(model) ytitle("Mean over test folds") title("Threshold-based metrics") legend(order(1 "Accuracy" 2 "Precision" 3 "Sensitivity" 4 "Specificity" 5 "F1") rows(1)) name(metrics_bar, replace)
+{res}{txt}
+{com}. graph export "fig_metrics_bar.png", replace width(1400)
+{txt}{p 0 4 2}
+(file {bf}
+fig_metrics_bar.png{rm}
+not found)
+{p_end}
+{p 0 4 2}
+file {bf}
+fig_metrics_bar.png{rm}
+saved as
+PNG
+format
+{p_end}
+
+{com}. display as text `"Figure: {c -(}browse "fig_auc_by_fold.png"{c )-}"'
+{res}{txt}Figure: {browse "fig_auc_by_fold.png"}
+
+{com}. display as text `"Figure: {c -(}browse "fig_metrics_bar.png"{c )-}"'
+{res}{txt}Figure: {browse "fig_metrics_bar.png"}
+
+{com}. restore
+{txt}
+{com}. 
+. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\User\Downloads\ridge_logit_final.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res} 9 Dec 2026, 16:23:33
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}
