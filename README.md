@@ -18,7 +18,7 @@ The final modelling notebooks report **22,311 children**, including **552 severe
 | 2–4 years | 13,423 | 255 | 1.90% |
 | All children | 22,311 | 552 | 2.47% |
 
-The low prevalence makes this an imbalanced classification problem. Both final machine-learning notebooks use the survey child weight (`chweight`) in model fitting and evaluation, and household/cluster identifiers (`hh1`) to keep observations from the same cluster together during cross-validation.
+The low prevalence makes this an imbalanced classification problem. All final machine-learning notebooks use the survey child weight (`chweight`) in model fitting and evaluation, and household/cluster identifiers (`hh1`) to keep observations from the same cluster together during cross-validation.
 
 ## Final modelling files
 
@@ -45,6 +45,14 @@ The pooled out-of-fold results in the log are:
 
 The Stata log is retained as the available `ridge_logit_final` artifact; it is an SMCL log file rather than an `.ipynb` notebook.
 
+### 4. XGBoost — `xgboost_and_lightgbm.ipynb`
+
+The XGBoost workflow uses the same outcome and survey/cluster structure as the Random Forest, with 49 model columns after categorical predictors are one-hot encoded. It uses a regularized grid of 8 configurations (tree depth, minimum child weight and L2 penalty) with early stopping, repeated stratified group cross-validation (5 folds × 3 repeats) with 3 inner folds, training-fold threshold selection, sigmoid probability calibration, and subgroup evaluation for children under 2 and aged 2–4.
+
+### 5. LightGBM — `xgboost_and_lightgbm.ipynb`
+
+The LightGBM workflow uses the same outcome, survey/cluster structure and 49 model columns as XGBoost. It uses a regularized grid of 8 configurations (tree depth and number of leaves, minimum child samples and L2 penalty) with early stopping, repeated stratified group cross-validation (5 folds × 3 repeats) with 3 inner folds, training-fold threshold selection, sigmoid probability calibration, and subgroup evaluation for children under 2 and aged 2–4.
+
 ## Selected results from the final machine-learning notebooks
 
 The following figures are the mean classification results across the 15 held-out test folds, with survey-weighted metrics. Classification metrics use the F1-optimal threshold selected from training data.
@@ -57,17 +65,23 @@ The following figures are the mean classification results across the 15 held-out
 | Random Forest — all children | 0.601 | 0.047 | 0.025 | 0.0244 | 0.174 | 0.058 | 0.085 |
 | Random Forest — under 2 | 0.622 | 0.062 | 0.033 | 0.0319 | 0.318 | 0.058 | 0.096 |
 | Random Forest — ages 2–4 | 0.520 | 0.031 | 0.020 | 0.0194 | 0.011 | 0.107 | 0.018 |
+| XGBoost — all children | 0.606 | 0.048 | 0.025 | 0.0244 | 0.158 | 0.058 | 0.080 |
+| XGBoost — under 2 | 0.615 | 0.063 | 0.033 | 0.0319 | 0.293 | 0.058 | 0.093 |
+| XGBoost — ages 2–4 | 0.543 | 0.031 | 0.020 | 0.0194 | 0.007 | 0.038 | 0.007 |
+| LightGBM — all children | 0.606 | 0.047 | 0.025 | 0.0244 | 0.159 | 0.056 | 0.078 |
+| LightGBM — under 2 | 0.617 | 0.060 | 0.033 | 0.0319 | 0.294 | 0.056 | 0.090 |
+| LightGBM — ages 2–4 | 0.541 | 0.031 | 0.020 | 0.0194 | 0.006 | 0.132 | 0.009 |
 
-The final CatBoost and Random Forest results show modest discrimination overall, with more useful ranking performance among children under 2. Performance is weak for children aged 2–4. Because severe wasting is uncommon, accuracy alone is not an informative measure of model quality; PR-AUC, sensitivity, precision, calibration, and the proportion of children flagged should be considered together. The reported results do not support treating either model as a standalone diagnostic tool.
+The final CatBoost, Random Forest, XGBoost and LightGBM results show modest discrimination overall, with more useful ranking performance among children under 2. Performance is weak for children aged 2–4. Because severe wasting is uncommon, accuracy alone is not an informative measure of model quality; PR-AUC, sensitivity, precision, calibration, and the proportion of children flagged should be considered together. The reported results do not support treating any of these models as a standalone diagnostic tool.
 
 ## Reproducibility
 
 1. Clone or download this repository.
-2. Install the Python dependencies used by the relevant notebook, including pandas, numpy, matplotlib, scikit-learn, statsmodels, and CatBoost; the CatBoost notebook also uses SHAP and LIME for interpretation.
+2. Install the Python dependencies used by the relevant notebook, including pandas, numpy, matplotlib, scikit-learn, statsmodels, CatBoost, XGBoost, and LightGBM; the CatBoost notebook also uses SHAP and LIME for interpretation.
 3. Open the required final notebook and run its cells in order.
 4. Keep the revised Stata dataset in the same working directory as the notebooks, or update the `DATA_PATH` variable.
 
-The CatBoost and Random Forest notebooks create their respective output directories when run. Their evaluation design, saved predictions, diagnostics, and interpretation plots are documented in the notebooks themselves.
+The CatBoost, Random Forest, and XGBoost/LightGBM notebooks create their respective output directories when run. Their evaluation design, saved predictions, diagnostics, and interpretation plots are documented in the notebooks themselves.
 
 ## Interpretation and limitations
 
