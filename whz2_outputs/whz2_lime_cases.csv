@@ -1,7 +1,0 @@
-Model,Observed WHZ2 group,Observed WHZ2,Predicted WHZ2,Prediction error,LIME HTML
-Random Forest,Lower observed WHZ2 third,-1.83,-1.004916857215352,0.8250831427846481,random_forest_lime_lower_observed_whz2_third.html
-Random Forest,Middle observed WHZ2 third,-0.82,-0.8760981893898272,-0.05609818938982725,random_forest_lime_middle_observed_whz2_third.html
-Random Forest,Upper observed WHZ2 third,0.15,-0.8901311863119801,-1.04013118631198,random_forest_lime_upper_observed_whz2_third.html
-LightGBM,Lower observed WHZ2 third,-1.83,-0.997587601770285,0.832412398229715,lightgbm_lime_lower_observed_whz2_third.html
-LightGBM,Middle observed WHZ2 third,-0.82,-0.8057262017711916,0.014273798228808365,lightgbm_lime_middle_observed_whz2_third.html
-LightGBM,Upper observed WHZ2 third,0.15,-0.9299850789339688,-1.0799850789339687,lightgbm_lime_upper_observed_whz2_third.html
